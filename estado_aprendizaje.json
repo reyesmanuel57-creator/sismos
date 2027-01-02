@@ -1,7 +1,7 @@
 {
-  "actualizado": "2027-01-01T20:17:56.234450+00:00",
-  "ultimo_sismo": "2027-01-01T19:55:16+00:00",
-  "n_eventos_escaneados": 6291,
+  "actualizado": "2027-01-02T01:28:35.021662+00:00",
+  "ultimo_sismo": "2027-01-01T23:37:38+00:00",
+  "n_eventos_escaneados": 6292,
   "fuente_datos": "USGS (histórico) + CSN y sismologia.cl (reciente)",
   "vigilancia": {
     "estado": "VIGILANCIA",
@@ -10,34 +10,50 @@
   "actividad_reciente": [],
   "monitor_en_vivo": [
     {
-      "mag": 4.6,
-      "zona": "Maule–Ñuble",
-      "lugar": "27 km al noreste de Chillán",
+      "mag": 3.6,
+      "zona": "Coquimbo (La Serena)",
+      "lugar": "20 km al sur de Punitaqui",
       "hace_horas": 0.0,
-      "profundidad": 80,
+      "profundidad": 64,
+      "hora_utc": "01-01 23:37"
+    },
+    {
+      "mag": 3.5,
+      "zona": "Valparaíso–Metropolitana",
+      "lugar": "68 km al noreste de Los Andes",
+      "hace_horas": 1.8,
+      "profundidad": 120,
+      "hora_utc": "01-01 21:50"
+    },
+    {
+      "mag": 4.5,
+      "zona": "Maule–Ñuble",
+      "lugar": "9 km N of Coihueco, Chile",
+      "hace_horas": 3.7,
+      "profundidad": 82,
       "hora_utc": "01-01 19:55"
     },
     {
       "mag": 4.1,
       "zona": "Antofagasta",
-      "lugar": "83 km al oeste de San Antonio de los Cobres",
-      "hace_horas": 3.4,
+      "lugar": "Antofagasta",
+      "hace_horas": 7.1,
       "profundidad": 178,
       "hora_utc": "01-01 16:29"
     },
     {
       "mag": 3.6,
       "zona": "Arica–Parinacota",
-      "lugar": "42 km al noreste de Cuya",
-      "hace_horas": 4.7,
+      "lugar": "Arica–Parinacota",
+      "hace_horas": 8.4,
       "profundidad": 26,
       "hora_utc": "01-01 15:15"
     },
     {
       "mag": 3.9,
       "zona": "Tarapacá (Iquique)",
-      "lugar": "57 km al noroeste de Mejillones",
-      "hace_horas": 4.9,
+      "lugar": "Tarapacá (Iquique)",
+      "hace_horas": 8.6,
       "profundidad": 30,
       "hora_utc": "01-01 15:03"
     },
@@ -45,7 +61,7 @@
       "mag": 3.5,
       "zona": "Antofagasta",
       "lugar": "Antofagasta",
-      "hace_horas": 10.5,
+      "hace_horas": 14.2,
       "profundidad": 236,
       "hora_utc": "01-01 09:27"
     },
@@ -53,7 +69,7 @@
       "mag": 3.5,
       "zona": "Arica–Parinacota",
       "lugar": "Arica–Parinacota",
-      "hace_horas": 10.9,
+      "hace_horas": 14.6,
       "profundidad": 10,
       "hora_utc": "01-01 09:00"
     },
@@ -61,7 +77,7 @@
       "mag": 4.4,
       "zona": "Antofagasta",
       "lugar": "Antofagasta",
-      "hace_horas": 13.5,
+      "hace_horas": 17.2,
       "profundidad": 118,
       "hora_utc": "01-01 06:23"
     },
@@ -69,7 +85,7 @@
       "mag": 3.6,
       "zona": "Antofagasta",
       "lugar": "Antofagasta",
-      "hace_horas": 13.7,
+      "hace_horas": 17.4,
       "profundidad": 115,
       "hora_utc": "01-01 06:15"
     },
@@ -77,7 +93,7 @@
       "mag": 3.9,
       "zona": "Antofagasta",
       "lugar": "Antofagasta",
-      "hace_horas": 17.5,
+      "hace_horas": 21.3,
       "profundidad": 246,
       "hora_utc": "01-01 02:22"
     },
@@ -85,25 +101,9 @@
       "mag": 4.3,
       "zona": "Coquimbo (La Serena)",
       "lugar": "Coquimbo (La Serena)",
-      "hace_horas": 17.6,
+      "hace_horas": 21.3,
       "profundidad": 24,
       "hora_utc": "01-01 02:20"
-    },
-    {
-      "mag": 3.7,
-      "zona": "Antofagasta",
-      "lugar": "Antofagasta",
-      "hace_horas": 18.1,
-      "profundidad": 211,
-      "hora_utc": "01-01 01:50"
-    },
-    {
-      "mag": 3.6,
-      "zona": "Coquimbo (La Serena)",
-      "lugar": "Coquimbo (La Serena)",
-      "hace_horas": 24.2,
-      "profundidad": 28,
-      "hora_utc": "31-12 19:45"
     }
   ],
   "clima_regiones": [
@@ -112,9 +112,9 @@
       "ciudad": "Arica",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 23,
-          "t_max": 29,
+          "t_max": 28,
           "lluvia_mm": 0.0,
           "prob_lluvia": 5,
           "mm_max_historico": 3.1,
@@ -127,13 +127,13 @@
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 31.2,
+            "ecmwf_ifs025": 30.9,
             "gfs_seamless": 26.2,
             "icon_seamless": 29.2,
             "gem_seamless": 31.9,
             "meteofrance_seamless": 32.2
           },
-          "med_tmax": 31.2,
+          "med_tmax": 30.9,
           "n_modelos": 5,
           "acuerdo_modelos": 2.2,
           "desc": "Nublado",
@@ -142,7 +142,7 @@
           "confianza": 91
         },
         {
-          "fecha": "2027-01-02",
+          "fecha": "2027-01-03",
           "t_min": 23,
           "t_max": 29,
           "lluvia_mm": 0.0,
@@ -151,89 +151,59 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 69,
+          "nubosidad": 67,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 27.8,
+          "radiacion_mj": 29.0,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 31.5,
+            "ecmwf_ifs025": 31.7,
             "gfs_seamless": 25.8,
             "icon_seamless": 28.9,
             "gem_seamless": 32.1,
-            "meteofrance_seamless": 32.8
+            "meteofrance_seamless": 32.4
           },
-          "med_tmax": 31.5,
+          "med_tmax": 31.7,
           "n_modelos": 5,
-          "acuerdo_modelos": 2.6,
+          "acuerdo_modelos": 2.5,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 87
         },
         {
-          "fecha": "2027-01-03",
+          "fecha": "2027-01-04",
           "t_min": 23,
-          "t_max": 28,
+          "t_max": 29,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
           "mm_max_historico": 3.1,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 49,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 27.5,
+          "nubosidad": 52,
+          "nubosidad_desc": "Nuboso",
+          "radiacion_mj": 27.6,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 31.8,
-            "gfs_seamless": 25.1,
+            "ecmwf_ifs025": 32.0,
+            "gfs_seamless": 25.3,
             "icon_seamless": 28.4,
             "gem_seamless": 32.1,
-            "meteofrance_seamless": 32.4
+            "meteofrance_seamless": 32.9
           },
-          "med_tmax": 31.8,
+          "med_tmax": 32.0,
           "n_modelos": 5,
-          "acuerdo_modelos": 2.8,
-          "desc": "Llovizna leve",
-          "icono": "🌦️",
+          "acuerdo_modelos": 2.9,
+          "desc": "Nublado",
+          "icono": "☁️",
           "alertas": [],
           "confianza": 83
         },
         {
-          "fecha": "2027-01-04",
-          "t_min": 22,
-          "t_max": 28,
-          "lluvia_mm": 0.0,
-          "prob_lluvia": 0,
-          "mm_max_historico": 3.1,
-          "lluvia_fuerte_pct": 0,
-          "prob_helada": 0,
-          "viento": 18,
-          "nubosidad": 57,
-          "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 28.6,
-          "sesgo_corregido": 0.0,
-          "postproceso_ia": true,
-          "modelos_tmax": {
-            "ecmwf_ifs025": 31.0,
-            "gfs_seamless": 25.1,
-            "icon_seamless": 28.2,
-            "gem_seamless": 32.4,
-            "meteofrance_seamless": 30.9
-          },
-          "med_tmax": 30.9,
-          "n_modelos": 5,
-          "acuerdo_modelos": 2.6,
-          "desc": "Nublado",
-          "icono": "☁️",
-          "alertas": [],
-          "confianza": 82
-        },
-        {
           "fecha": "2027-01-05",
-          "t_min": 23,
+          "t_min": 22,
           "t_max": 28,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
@@ -241,33 +211,63 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 60,
-          "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 26.4,
+          "nubosidad": 37,
+          "nubosidad_desc": "Parcial",
+          "radiacion_mj": 28.1,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 30.4,
-            "gfs_seamless": 25.3,
+            "ecmwf_ifs025": 31.2,
+            "gfs_seamless": 25.2,
+            "icon_seamless": 28.2,
+            "gem_seamless": 32.4,
+            "meteofrance_seamless": 31.4
+          },
+          "med_tmax": 31.2,
+          "n_modelos": 5,
+          "acuerdo_modelos": 2.6,
+          "desc": "Nublado",
+          "icono": "☁️",
+          "alertas": [],
+          "confianza": 81
+        },
+        {
+          "fecha": "2027-01-06",
+          "t_min": 23,
+          "t_max": 28,
+          "lluvia_mm": 0.0,
+          "prob_lluvia": 0,
+          "mm_max_historico": 2.2,
+          "lluvia_fuerte_pct": 0,
+          "prob_helada": 0,
+          "viento": 18,
+          "nubosidad": 68,
+          "nubosidad_desc": "Nuboso",
+          "radiacion_mj": 26.9,
+          "sesgo_corregido": 0.0,
+          "postproceso_ia": true,
+          "modelos_tmax": {
+            "ecmwf_ifs025": 30.3,
+            "gfs_seamless": 25.1,
             "icon_seamless": 28.4,
             "gem_seamless": 32.4,
-            "meteofrance_seamless": 29.4
+            "meteofrance_seamless": 29.35
           },
-          "med_tmax": 29.4,
+          "med_tmax": 29.35,
           "n_modelos": 4,
-          "acuerdo_modelos": 2.6,
+          "acuerdo_modelos": 2.7,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 72
         },
         {
-          "fecha": "2027-01-06",
+          "fecha": "2027-01-07",
           "t_min": 24,
           "t_max": 29,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
-          "mm_max_historico": 2.2,
+          "mm_max_historico": 2.7,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
@@ -277,26 +277,26 @@
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 30.6,
-            "gfs_seamless": 25.6,
+            "ecmwf_ifs025": 31.0,
+            "gfs_seamless": 25.5,
             "icon_seamless": 29.0,
             "gem_seamless": 31.3,
-            "meteofrance_seamless": 29.8
+            "meteofrance_seamless": 30.0
           },
-          "med_tmax": 29.8,
+          "med_tmax": 30.0,
           "n_modelos": 4,
-          "acuerdo_modelos": 2.2,
+          "acuerdo_modelos": 2.3,
           "desc": "—",
           "icono": "•",
           "alertas": [],
           "confianza": 69
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 23,
           "t_max": 29,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 2,
+          "prob_lluvia": 3,
           "mm_max_historico": 2.7,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
@@ -307,19 +307,19 @@
           "sesgo_corregido": -0.18,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 30.3,
-            "gfs_seamless": 25.7,
+            "ecmwf_ifs025": 30.5,
+            "gfs_seamless": 25.2,
             "icon_seamless": 28.9,
             "gem_seamless": 31.5,
-            "meteofrance_seamless": 29.6
+            "meteofrance_seamless": 29.7
           },
-          "med_tmax": 29.6,
+          "med_tmax": 29.7,
           "n_modelos": 4,
-          "acuerdo_modelos": 2.2,
+          "acuerdo_modelos": 2.4,
           "desc": "—",
           "icono": "•",
           "alertas": [],
-          "confianza": 66
+          "confianza": 64
         }
       ],
       "metodo": "ensemble de 5 modelos atmosféricos + modelo propio",
@@ -352,7 +352,7 @@
         {
           "hora": "13:00",
           "fecha": "2027-01-01",
-          "wm2": 821
+          "wm2": 820
         },
         {
           "hora": "14:00",
@@ -362,102 +362,102 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 877
+          "wm2": 883
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 819
+          "wm2": 834
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 697
+          "wm2": 709
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 478
+          "wm2": 479
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 253
+          "wm2": 246
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 82
+          "wm2": 77
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-01",
-          "wm2": 2
+          "wm2": 1
         },
         {
           "hora": "08:00",
           "fecha": "2027-01-02",
-          "wm2": 25
+          "wm2": 22
         },
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 150
+          "wm2": 141
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 305
+          "wm2": 306
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 464
+          "wm2": 489
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 606
+          "wm2": 664
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 719
+          "wm2": 813
         },
         {
           "hora": "14:00",
           "fecha": "2027-01-02",
-          "wm2": 794
+          "wm2": 905
         },
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 828
+          "wm2": 919
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 805
+          "wm2": 858
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 706
+          "wm2": 731
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 534
+          "wm2": 549
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 326
+          "wm2": 338
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-02",
-          "wm2": 120
+          "wm2": 125
         },
         {
           "hora": "21:00",
@@ -471,36 +471,6 @@
       "ciudad": "Iquique",
       "dias": [
         {
-          "fecha": "2027-01-01",
-          "t_min": 22,
-          "t_max": 27,
-          "lluvia_mm": 0.0,
-          "prob_lluvia": 0,
-          "mm_max_historico": 0.4,
-          "lluvia_fuerte_pct": 0,
-          "prob_helada": 0,
-          "viento": 14,
-          "nubosidad": 47,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 29.6,
-          "sesgo_corregido": 0.0,
-          "postproceso_ia": true,
-          "modelos_tmax": {
-            "ecmwf_ifs025": 25.5,
-            "gfs_seamless": 26.0,
-            "icon_seamless": 28.6,
-            "gem_seamless": 25.5,
-            "meteofrance_seamless": 25.6
-          },
-          "med_tmax": 25.6,
-          "n_modelos": 5,
-          "acuerdo_modelos": 1.2,
-          "desc": "Nublado",
-          "icono": "☁️",
-          "alertas": [],
-          "confianza": 96
-        },
-        {
           "fecha": "2027-01-02",
           "t_min": 22,
           "t_max": 27,
@@ -510,29 +480,29 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 14,
-          "nubosidad": 43,
+          "nubosidad": 39,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 30.1,
+          "radiacion_mj": 30.0,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 25.4,
-            "gfs_seamless": 26.5,
+            "ecmwf_ifs025": 25.7,
+            "gfs_seamless": 26.0,
             "icon_seamless": 28.6,
-            "gem_seamless": 25.6,
+            "gem_seamless": 25.5,
             "meteofrance_seamless": 25.7
           },
           "med_tmax": 25.7,
           "n_modelos": 5,
           "acuerdo_modelos": 1.2,
-          "desc": "Parcial nublado",
-          "icono": "⛅",
+          "desc": "Nublado",
+          "icono": "☁️",
           "alertas": [],
-          "confianza": 93
+          "confianza": 96
         },
         {
           "fecha": "2027-01-03",
-          "t_min": 21,
+          "t_min": 22,
           "t_max": 27,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
@@ -540,25 +510,25 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 14,
-          "nubosidad": 27,
+          "nubosidad": 34,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 30.8,
+          "radiacion_mj": 30.4,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 25.1,
-            "gfs_seamless": 25.1,
-            "icon_seamless": 28.5,
-            "gem_seamless": 25.8,
-            "meteofrance_seamless": 25.5
+            "ecmwf_ifs025": 25.6,
+            "gfs_seamless": 26.3,
+            "icon_seamless": 28.6,
+            "gem_seamless": 25.6,
+            "meteofrance_seamless": 25.7
           },
-          "med_tmax": 25.5,
+          "med_tmax": 25.7,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.3,
+          "acuerdo_modelos": 1.1,
           "desc": "Parcial nublado",
           "icono": "⛅",
           "alertas": [],
-          "confianza": 91
+          "confianza": 93
         },
         {
           "fecha": "2027-01-04",
@@ -570,49 +540,79 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 14,
-          "nubosidad": 33,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 28.0,
+          "nubosidad": 16,
+          "nubosidad_desc": "Despejado",
+          "radiacion_mj": 30.6,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 24.8,
-            "gfs_seamless": 25.4,
-            "icon_seamless": 28.0,
-            "gem_seamless": 25.9,
-            "meteofrance_seamless": 25.4
+            "ecmwf_ifs025": 25.2,
+            "gfs_seamless": 26.1,
+            "icon_seamless": 28.5,
+            "gem_seamless": 25.8,
+            "meteofrance_seamless": 25.7
           },
-          "med_tmax": 25.4,
+          "med_tmax": 25.8,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.1,
-          "desc": "Parcial nublado",
-          "icono": "⛅",
+          "acuerdo_modelos": 1.2,
+          "desc": "Mayormente despejado",
+          "icono": "🌤️",
           "alertas": [],
-          "confianza": 88
+          "confianza": 91
         },
         {
           "fecha": "2027-01-05",
           "t_min": 21,
           "t_max": 27,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 1,
+          "prob_lluvia": 0,
           "mm_max_historico": 0.5,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 14,
-          "nubosidad": 49,
+          "nubosidad": 37,
+          "nubosidad_desc": "Parcial",
+          "radiacion_mj": 28.3,
+          "sesgo_corregido": 0.0,
+          "postproceso_ia": true,
+          "modelos_tmax": {
+            "ecmwf_ifs025": 24.9,
+            "gfs_seamless": 25.9,
+            "icon_seamless": 28.0,
+            "gem_seamless": 25.9,
+            "meteofrance_seamless": 25.4
+          },
+          "med_tmax": 25.9,
+          "n_modelos": 5,
+          "acuerdo_modelos": 1.1,
+          "desc": "Parcial nublado",
+          "icono": "⛅",
+          "alertas": [],
+          "confianza": 89
+        },
+        {
+          "fecha": "2027-01-06",
+          "t_min": 21,
+          "t_max": 27,
+          "lluvia_mm": 0.0,
+          "prob_lluvia": 0,
+          "mm_max_historico": 0.5,
+          "lluvia_fuerte_pct": 0,
+          "prob_helada": 0,
+          "viento": 14,
+          "nubosidad": 45,
           "nubosidad_desc": "Parcial",
           "radiacion_mj": 27.7,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 25.0,
-            "gfs_seamless": 25.5,
+            "gfs_seamless": 25.7,
             "icon_seamless": 28.3,
             "gem_seamless": 25.6,
-            "meteofrance_seamless": 25.55
+            "meteofrance_seamless": 25.65
           },
-          "med_tmax": 25.55,
+          "med_tmax": 25.65,
           "n_modelos": 4,
           "acuerdo_modelos": 1.3,
           "desc": "Parcial nublado",
@@ -621,37 +621,37 @@
           "confianza": 79
         },
         {
-          "fecha": "2027-01-06",
+          "fecha": "2027-01-07",
           "t_min": 23,
           "t_max": 25,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
-          "mm_max_historico": 0.5,
+          "mm_max_historico": 2.7,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 14,
           "nubosidad": 58,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 26.7,
+          "radiacion_mj": 27.2,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 25.1,
-            "gfs_seamless": 25.6,
+            "ecmwf_ifs025": 25.0,
+            "gfs_seamless": 25.8,
             "icon_seamless": 28.6,
             "gem_seamless": 25.3,
-            "meteofrance_seamless": 25.450000000000003
+            "meteofrance_seamless": 25.55
           },
-          "med_tmax": 25.450000000000003,
+          "med_tmax": 25.55,
           "n_modelos": 4,
           "acuerdo_modelos": 1.4,
-          "desc": "—",
-          "icono": "•",
+          "desc": "Nublado",
+          "icono": "☁️",
           "alertas": [],
           "confianza": 73
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 22,
           "t_max": 27,
           "lluvia_mm": 0.0,
@@ -662,17 +662,17 @@
           "viento": 14,
           "nubosidad": 66,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 25.2,
+          "radiacion_mj": 25.6,
           "sesgo_corregido": -1.57,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 24.7,
-            "gfs_seamless": 25.4,
+            "ecmwf_ifs025": 24.9,
+            "gfs_seamless": 25.2,
             "icon_seamless": 28.6,
             "gem_seamless": 24.9,
-            "meteofrance_seamless": 25.15
+            "meteofrance_seamless": 25.049999999999997
           },
-          "med_tmax": 25.15,
+          "med_tmax": 25.049999999999997,
           "n_modelos": 4,
           "acuerdo_modelos": 1.6,
           "desc": "Nublado",
@@ -721,32 +721,32 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 976
+          "wm2": 969
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 852
+          "wm2": 836
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 685
+          "wm2": 659
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 492
+          "wm2": 456
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 293
+          "wm2": 258
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 110
+          "wm2": 92
         },
         {
           "hora": "21:00",
@@ -761,32 +761,32 @@
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 262
+          "wm2": 263
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 488
+          "wm2": 491
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 694
+          "wm2": 700
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 866
+          "wm2": 874
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 990
+          "wm2": 999
         },
         {
           "hora": "14:00",
           "fecha": "2027-01-02",
-          "wm2": 1048
+          "wm2": 1054
         },
         {
           "hora": "15:00",
@@ -796,27 +796,27 @@
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 941
+          "wm2": 933
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 787
+          "wm2": 775
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 580
+          "wm2": 566
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 352
+          "wm2": 341
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-02",
-          "wm2": 134
+          "wm2": 129
         },
         {
           "hora": "21:00",
@@ -830,7 +830,7 @@
       "ciudad": "Antofagasta",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 20,
           "t_max": 25,
           "lluvia_mm": 0.0,
@@ -838,29 +838,29 @@
           "mm_max_historico": 0.1,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
-          "viento": 19,
-          "nubosidad": 52,
-          "nubosidad_desc": "Nuboso",
+          "viento": 18,
+          "nubosidad": 49,
+          "nubosidad_desc": "Parcial",
           "radiacion_mj": 27.1,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 23.2,
+            "ecmwf_ifs025": 23.3,
             "gfs_seamless": 24.0,
             "icon_seamless": 27.9,
             "gem_seamless": 27.6,
-            "meteofrance_seamless": 24.1
+            "meteofrance_seamless": 24.4
           },
-          "med_tmax": 24.1,
+          "med_tmax": 24.4,
           "n_modelos": 5,
-          "acuerdo_modelos": 2.0,
+          "acuerdo_modelos": 1.9,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
-          "confianza": 92
+          "confianza": 93
         },
         {
-          "fecha": "2027-01-02",
+          "fecha": "2027-01-03",
           "t_min": 20,
           "t_max": 25,
           "lluvia_mm": 0.0,
@@ -869,14 +869,14 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 78,
+          "nubosidad": 79,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 27.6,
+          "radiacion_mj": 29.3,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 23.2,
-            "gfs_seamless": 23.7,
+            "gfs_seamless": 23.6,
             "icon_seamless": 28.1,
             "gem_seamless": 28.2,
             "meteofrance_seamless": 24.4
@@ -890,36 +890,6 @@
           "confianza": 88
         },
         {
-          "fecha": "2027-01-03",
-          "t_min": 20,
-          "t_max": 25,
-          "lluvia_mm": 0.0,
-          "prob_lluvia": 0,
-          "mm_max_historico": 0.1,
-          "lluvia_fuerte_pct": 0,
-          "prob_helada": 0,
-          "viento": 18,
-          "nubosidad": 16,
-          "nubosidad_desc": "Despejado",
-          "radiacion_mj": 30.5,
-          "sesgo_corregido": 0.0,
-          "postproceso_ia": true,
-          "modelos_tmax": {
-            "ecmwf_ifs025": 23.4,
-            "gfs_seamless": 23.2,
-            "icon_seamless": 27.6,
-            "gem_seamless": 29.5,
-            "meteofrance_seamless": 24.4
-          },
-          "med_tmax": 24.4,
-          "n_modelos": 5,
-          "acuerdo_modelos": 2.5,
-          "desc": "Mayormente despejado",
-          "icono": "🌤️",
-          "alertas": [],
-          "confianza": 85
-        },
-        {
           "fecha": "2027-01-04",
           "t_min": 20,
           "t_max": 25,
@@ -929,44 +899,74 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 45,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 29.6,
+          "nubosidad": 17,
+          "nubosidad_desc": "Despejado",
+          "radiacion_mj": 30.8,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 23.4,
-            "gfs_seamless": 23.1,
-            "icon_seamless": 27.5,
-            "gem_seamless": 31.9,
-            "meteofrance_seamless": 24.3
+            "gfs_seamless": 23.5,
+            "icon_seamless": 27.6,
+            "gem_seamless": 29.5,
+            "meteofrance_seamless": 24.4
           },
-          "med_tmax": 24.3,
+          "med_tmax": 24.4,
           "n_modelos": 5,
-          "acuerdo_modelos": 3.3,
-          "desc": "Niebla",
-          "icono": "🌫️",
+          "acuerdo_modelos": 2.4,
+          "desc": "Mayormente despejado",
+          "icono": "🌤️",
           "alertas": [],
-          "confianza": 78
+          "confianza": 85
         },
         {
           "fecha": "2027-01-05",
           "t_min": 20,
           "t_max": 25,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 7,
+          "prob_lluvia": 0,
           "mm_max_historico": 0.1,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 76,
+          "nubosidad": 50,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 24.6,
+          "radiacion_mj": 28.6,
+          "sesgo_corregido": 0.0,
+          "postproceso_ia": true,
+          "modelos_tmax": {
+            "ecmwf_ifs025": 23.5,
+            "gfs_seamless": 23.6,
+            "icon_seamless": 27.5,
+            "gem_seamless": 31.9,
+            "meteofrance_seamless": 24.3
+          },
+          "med_tmax": 24.3,
+          "n_modelos": 5,
+          "acuerdo_modelos": 3.2,
+          "desc": "Nublado",
+          "icono": "☁️",
+          "alertas": [],
+          "confianza": 79
+        },
+        {
+          "fecha": "2027-01-06",
+          "t_min": 20,
+          "t_max": 25,
+          "lluvia_mm": 0.0,
+          "prob_lluvia": 5,
+          "mm_max_historico": 0.1,
+          "lluvia_fuerte_pct": 0,
+          "prob_helada": 0,
+          "viento": 18,
+          "nubosidad": 66,
+          "nubosidad_desc": "Nuboso",
+          "radiacion_mj": 23.9,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 23.6,
-            "gfs_seamless": 23.4,
+            "gfs_seamless": 23.6,
             "icon_seamless": 26.6,
             "gem_seamless": 30.4,
             "meteofrance_seamless": 25.1
@@ -977,40 +977,40 @@
           "desc": "Niebla",
           "icono": "🌫️",
           "alertas": [],
-          "confianza": 71
-        },
-        {
-          "fecha": "2027-01-06",
-          "t_min": 21,
-          "t_max": 25,
-          "lluvia_mm": 0.0,
-          "prob_lluvia": 11,
-          "mm_max_historico": 0.1,
-          "lluvia_fuerte_pct": 0,
-          "prob_helada": 0,
-          "viento": 18,
-          "nubosidad": 74,
-          "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 22.1,
-          "sesgo_corregido": 0.0,
-          "postproceso_ia": false,
-          "modelos_tmax": {
-            "ecmwf_ifs025": 23.1,
-            "gfs_seamless": 22.6,
-            "icon_seamless": 26.4,
-            "gem_seamless": 29.3,
-            "meteofrance_seamless": 24.75
-          },
-          "med_tmax": 24.75,
-          "n_modelos": 4,
-          "acuerdo_modelos": 2.7,
-          "desc": "—",
-          "icono": "•",
-          "alertas": [],
-          "confianza": 67
+          "confianza": 72
         },
         {
           "fecha": "2027-01-07",
+          "t_min": 21,
+          "t_max": 25,
+          "lluvia_mm": 0.0,
+          "prob_lluvia": 8,
+          "mm_max_historico": 0.1,
+          "lluvia_fuerte_pct": 0,
+          "prob_helada": 0,
+          "viento": 19,
+          "nubosidad": 66,
+          "nubosidad_desc": "Nuboso",
+          "radiacion_mj": 23.4,
+          "sesgo_corregido": 0.0,
+          "postproceso_ia": false,
+          "modelos_tmax": {
+            "ecmwf_ifs025": 23.2,
+            "gfs_seamless": 23.5,
+            "icon_seamless": 26.4,
+            "gem_seamless": 29.3,
+            "meteofrance_seamless": 24.95
+          },
+          "med_tmax": 24.95,
+          "n_modelos": 4,
+          "acuerdo_modelos": 2.5,
+          "desc": "—",
+          "icono": "•",
+          "alertas": [],
+          "confianza": 68
+        },
+        {
+          "fecha": "2027-01-08",
           "t_min": 20,
           "t_max": 26,
           "lluvia_mm": 0.0,
@@ -1019,23 +1019,23 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 19,
-          "nubosidad": 51,
-          "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 26.9,
+          "nubosidad": 36,
+          "nubosidad_desc": "Parcial",
+          "radiacion_mj": 29.4,
           "sesgo_corregido": -0.99,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 23.2,
-            "gfs_seamless": 22.6,
+            "ecmwf_ifs025": 23.4,
+            "gfs_seamless": 22.9,
             "icon_seamless": 27.3,
             "gem_seamless": 28.6,
-            "meteofrance_seamless": 25.25
+            "meteofrance_seamless": 25.35
           },
-          "med_tmax": 25.25,
+          "med_tmax": 25.35,
           "n_modelos": 4,
-          "acuerdo_modelos": 2.6,
-          "desc": "—",
-          "icono": "•",
+          "acuerdo_modelos": 2.5,
+          "desc": "Parcial nublado",
+          "icono": "⛅",
           "alertas": [],
           "confianza": 64
         }
@@ -1065,12 +1065,12 @@
         {
           "hora": "12:00",
           "fecha": "2027-01-01",
-          "wm2": 677
+          "wm2": 674
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-01",
-          "wm2": 805
+          "wm2": 799
         },
         {
           "hora": "14:00",
@@ -1080,32 +1080,32 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 878
+          "wm2": 909
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 811
+          "wm2": 877
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 697
+          "wm2": 763
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 525
+          "wm2": 571
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 330
+          "wm2": 351
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 139
+          "wm2": 146
         },
         {
           "hora": "21:00",
@@ -1115,67 +1115,67 @@
         {
           "hora": "08:00",
           "fecha": "2027-01-02",
-          "wm2": 45
+          "wm2": 52
         },
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 209
+          "wm2": 231
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 411
+          "wm2": 430
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 613
+          "wm2": 625
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 769
+          "wm2": 797
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 868
+          "wm2": 930
         },
         {
           "hora": "14:00",
           "fecha": "2027-01-02",
-          "wm2": 910
+          "wm2": 997
         },
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 897
+          "wm2": 978
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 827
+          "wm2": 884
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 706
+          "wm2": 742
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 542
+          "wm2": 566
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 352
+          "wm2": 366
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-02",
-          "wm2": 153
+          "wm2": 159
         },
         {
           "hora": "21:00",
@@ -1189,7 +1189,7 @@
       "ciudad": "Copiapó",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 19,
           "t_max": 29,
           "lluvia_mm": 0.0,
@@ -1204,43 +1204,43 @@
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 32.2,
-            "gfs_seamless": 31.6,
+            "ecmwf_ifs025": 32.7,
+            "gfs_seamless": 31.7,
             "icon_seamless": 30.6,
             "gem_seamless": 31.3,
             "meteofrance_seamless": 33.9
           },
-          "med_tmax": 31.6,
+          "med_tmax": 31.7,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.1,
+          "acuerdo_modelos": 1.2,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 96
         },
         {
-          "fecha": "2027-01-02",
+          "fecha": "2027-01-03",
           "t_min": 18,
-          "t_max": 28,
+          "t_max": 31,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
           "mm_max_historico": 0.0,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 55,
+          "nubosidad": 62,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 28.2,
+          "radiacion_mj": 28.9,
           "sesgo_corregido": 0.0,
-          "postproceso_ia": true,
+          "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 31.0,
-            "gfs_seamless": 31.4,
+            "ecmwf_ifs025": 31.2,
+            "gfs_seamless": 31.7,
             "icon_seamless": 30.0,
             "gem_seamless": 31.7,
-            "meteofrance_seamless": 32.3
+            "meteofrance_seamless": 32.5
           },
-          "med_tmax": 31.4,
+          "med_tmax": 31.7,
           "n_modelos": 5,
           "acuerdo_modelos": 0.8,
           "desc": "Nublado",
@@ -1249,7 +1249,7 @@
           "confianza": 95
         },
         {
-          "fecha": "2027-01-03",
+          "fecha": "2027-01-04",
           "t_min": 19,
           "t_max": 29,
           "lluvia_mm": 0.0,
@@ -1258,19 +1258,19 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 34,
+          "nubosidad": 43,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 32.2,
+          "radiacion_mj": 32.3,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 32.0,
-            "gfs_seamless": 32.2,
+            "gfs_seamless": 31.9,
             "icon_seamless": 30.9,
             "gem_seamless": 32.1,
             "meteofrance_seamless": 32.6
           },
-          "med_tmax": 32.1,
+          "med_tmax": 32.0,
           "n_modelos": 5,
           "acuerdo_modelos": 0.6,
           "desc": "Nublado",
@@ -1279,7 +1279,7 @@
           "confianza": 94
         },
         {
-          "fecha": "2027-01-04",
+          "fecha": "2027-01-05",
           "t_min": 21,
           "t_max": 33,
           "lluvia_mm": 0.0,
@@ -1290,19 +1290,19 @@
           "viento": 18,
           "nubosidad": 3,
           "nubosidad_desc": "Despejado",
-          "radiacion_mj": 32.8,
+          "radiacion_mj": 33.0,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 32.0,
-            "gfs_seamless": 33.1,
+            "ecmwf_ifs025": 32.5,
+            "gfs_seamless": 33.6,
             "icon_seamless": 32.0,
             "gem_seamless": 34.2,
-            "meteofrance_seamless": 35.6
+            "meteofrance_seamless": 36.9
           },
-          "med_tmax": 33.1,
+          "med_tmax": 33.6,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.4,
+          "acuerdo_modelos": 1.7,
           "desc": "Despejado",
           "icono": "☀️",
           "alertas": [
@@ -1312,11 +1312,11 @@
               "icono": "🔥"
             }
           ],
-          "confianza": 87
+          "confianza": 86
         },
         {
-          "fecha": "2027-01-05",
-          "t_min": 19,
+          "fecha": "2027-01-06",
+          "t_min": 20,
           "t_max": 29,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
@@ -1324,28 +1324,28 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 3,
+          "nubosidad": 4,
           "nubosidad_desc": "Despejado",
           "radiacion_mj": 32.4,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 31.5,
-            "gfs_seamless": 32.3,
+            "ecmwf_ifs025": 32.1,
+            "gfs_seamless": 33.2,
             "icon_seamless": 30.0,
             "gem_seamless": 32.9,
-            "meteofrance_seamless": 31.9
+            "meteofrance_seamless": 32.5
           },
-          "med_tmax": 31.9,
+          "med_tmax": 32.5,
           "n_modelos": 4,
-          "acuerdo_modelos": 1.1,
-          "desc": "Despejado",
-          "icono": "☀️",
+          "acuerdo_modelos": 1.3,
+          "desc": "Mayormente despejado",
+          "icono": "🌤️",
           "alertas": [],
           "confianza": 79
         },
         {
-          "fecha": "2027-01-06",
+          "fecha": "2027-01-07",
           "t_min": 18,
           "t_max": 30,
           "lluvia_mm": 0.0,
@@ -1360,13 +1360,13 @@
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 30.6,
-            "gfs_seamless": 30.7,
+            "ecmwf_ifs025": 30.2,
+            "gfs_seamless": 30.6,
             "icon_seamless": 29.9,
             "gem_seamless": 31.6,
-            "meteofrance_seamless": 30.65
+            "meteofrance_seamless": 30.4
           },
-          "med_tmax": 30.65,
+          "med_tmax": 30.4,
           "n_modelos": 4,
           "acuerdo_modelos": 0.6,
           "desc": "Mayormente despejado",
@@ -1375,34 +1375,34 @@
           "confianza": 77
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 17,
           "t_max": 31,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 2,
-          "mm_max_historico": 0.0,
+          "prob_lluvia": 1,
+          "mm_max_historico": 0.1,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 8,
+          "nubosidad": 10,
           "nubosidad_desc": "Despejado",
           "radiacion_mj": 32.7,
           "sesgo_corregido": -0.35,
           "postproceso_ia": false,
           "modelos_tmax": {
             "ecmwf_ifs025": 31.8,
-            "gfs_seamless": 30.4,
+            "gfs_seamless": 31.3,
             "icon_seamless": 30.8,
             "gem_seamless": 31.2,
-            "meteofrance_seamless": 31.0
+            "meteofrance_seamless": 31.25
           },
-          "med_tmax": 31.0,
+          "med_tmax": 31.25,
           "n_modelos": 4,
-          "acuerdo_modelos": 0.5,
+          "acuerdo_modelos": 0.4,
           "desc": "Mayormente despejado",
           "icono": "🌤️",
           "alertas": [],
-          "confianza": 73
+          "confianza": 74
         }
       ],
       "metodo": "ensemble de 5 modelos atmosféricos + modelo propio",
@@ -1445,27 +1445,27 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 1087
+          "wm2": 1083
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 1006
+          "wm2": 1002
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 866
+          "wm2": 863
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 673
+          "wm2": 671
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 445
+          "wm2": 444
         },
         {
           "hora": "20:00",
@@ -1480,72 +1480,72 @@
         {
           "hora": "08:00",
           "fecha": "2027-01-02",
-          "wm2": 37
+          "wm2": 41
         },
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 158
+          "wm2": 173
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 339
+          "wm2": 367
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 550
+          "wm2": 587
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 750
+          "wm2": 788
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 918
+          "wm2": 950
         },
         {
           "hora": "14:00",
           "fecha": "2027-01-02",
-          "wm2": 1021
+          "wm2": 1040
         },
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 1031
+          "wm2": 1024
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 954
+          "wm2": 939
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 822
+          "wm2": 792
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 635
+          "wm2": 605
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 417
+          "wm2": 394
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-02",
-          "wm2": 192
+          "wm2": 181
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-02",
-          "wm2": 18
+          "wm2": 17
         }
       ]
     },
@@ -1554,7 +1554,7 @@
       "ciudad": "La Serena",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 18,
           "t_max": 23,
           "lluvia_mm": 0.0,
@@ -1570,51 +1570,51 @@
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 25.7,
-            "gfs_seamless": 22.6,
+            "gfs_seamless": 22.7,
             "icon_seamless": 23.9,
             "gem_seamless": 23.9,
-            "meteofrance_seamless": 25.6
+            "meteofrance_seamless": 25.3
           },
           "med_tmax": 23.9,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.2,
+          "acuerdo_modelos": 1.1,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 96
         },
         {
-          "fecha": "2027-01-02",
+          "fecha": "2027-01-03",
           "t_min": 18,
           "t_max": 23,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 2,
+          "prob_lluvia": 1,
           "mm_max_historico": 1.4,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 15,
-          "nubosidad": 71,
+          "nubosidad": 73,
           "nubosidad_desc": "Nuboso",
           "radiacion_mj": 24.3,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 24.9,
-            "gfs_seamless": 21.8,
+            "gfs_seamless": 21.6,
             "icon_seamless": 22.5,
             "gem_seamless": 23.8,
-            "meteofrance_seamless": 24.2
+            "meteofrance_seamless": 24.5
           },
           "med_tmax": 23.8,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.1,
+          "acuerdo_modelos": 1.2,
           "desc": "Llovizna leve",
           "icono": "🌦️",
           "alertas": [],
           "confianza": 93
         },
         {
-          "fecha": "2027-01-03",
+          "fecha": "2027-01-04",
           "t_min": 17,
           "t_max": 23,
           "lluvia_mm": 0.0,
@@ -1622,7 +1622,7 @@
           "mm_max_historico": 1.4,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
-          "viento": 15,
+          "viento": 16,
           "nubosidad": 53,
           "nubosidad_desc": "Nuboso",
           "radiacion_mj": 28.0,
@@ -1630,51 +1630,51 @@
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 25.4,
-            "gfs_seamless": 22.2,
+            "gfs_seamless": 22.3,
             "icon_seamless": 24.3,
             "gem_seamless": 23.5,
-            "meteofrance_seamless": 26.4
+            "meteofrance_seamless": 26.1
           },
           "med_tmax": 24.3,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.5,
+          "acuerdo_modelos": 1.3,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 90
         },
         {
-          "fecha": "2027-01-04",
+          "fecha": "2027-01-05",
           "t_min": 17,
-          "t_max": 24,
+          "t_max": 23,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
           "mm_max_historico": 1.4,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 16,
-          "nubosidad": 32,
+          "nubosidad": 38,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 30.7,
+          "radiacion_mj": 29.7,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 26.4,
-            "gfs_seamless": 23.4,
+            "ecmwf_ifs025": 25.7,
+            "gfs_seamless": 23.3,
             "icon_seamless": 23.5,
             "gem_seamless": 24.5,
             "meteofrance_seamless": 26.7
           },
           "med_tmax": 24.5,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.4,
-          "desc": "Parcial nublado",
-          "icono": "⛅",
+          "acuerdo_modelos": 1.3,
+          "desc": "Nublado",
+          "icono": "☁️",
           "alertas": [],
-          "confianza": 87
+          "confianza": 88
         },
         {
-          "fecha": "2027-01-05",
+          "fecha": "2027-01-06",
           "t_min": 17,
           "t_max": 24,
           "lluvia_mm": 0.0,
@@ -1683,14 +1683,14 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 16,
-          "nubosidad": 43,
+          "nubosidad": 36,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 28.5,
+          "radiacion_mj": 29.1,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 26.1,
-            "gfs_seamless": 22.4,
+            "ecmwf_ifs025": 26.6,
+            "gfs_seamless": 22.9,
             "icon_seamless": 23.3,
             "gem_seamless": 24.3,
             "meteofrance_seamless": 23.8
@@ -1704,7 +1704,7 @@
           "confianza": 78
         },
         {
-          "fecha": "2027-01-06",
+          "fecha": "2027-01-07",
           "t_min": 18,
           "t_max": 24,
           "lluvia_mm": 0.0,
@@ -1713,14 +1713,14 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 16,
-          "nubosidad": 72,
+          "nubosidad": 70,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 28.7,
+          "radiacion_mj": 28.8,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 26.8,
-            "gfs_seamless": 21.9,
+            "ecmwf_ifs025": 26.4,
+            "gfs_seamless": 21.4,
             "icon_seamless": 24.5,
             "gem_seamless": 23.4,
             "meteofrance_seamless": 23.95
@@ -1734,34 +1734,34 @@
           "confianza": 71
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 17,
           "t_max": 25,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 1,
+          "prob_lluvia": 0,
           "mm_max_historico": 1.4,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 16,
-          "nubosidad": 22,
+          "nubosidad": 18,
           "nubosidad_desc": "Despejado",
-          "radiacion_mj": 31.5,
+          "radiacion_mj": 31.6,
           "sesgo_corregido": -1.22,
           "postproceso_ia": false,
           "modelos_tmax": {
             "ecmwf_ifs025": 28.2,
-            "gfs_seamless": 22.3,
+            "gfs_seamless": 22.6,
             "icon_seamless": 24.5,
             "gem_seamless": 23.7,
             "meteofrance_seamless": 24.1
           },
           "med_tmax": 24.1,
           "n_modelos": 4,
-          "acuerdo_modelos": 2.2,
-          "desc": "Parcial nublado",
-          "icono": "⛅",
+          "acuerdo_modelos": 2.1,
+          "desc": "Mayormente despejado",
+          "icono": "🌤️",
           "alertas": [],
-          "confianza": 65
+          "confianza": 66
         }
       ],
       "metodo": "ensemble de 5 modelos atmosféricos + modelo propio",
@@ -1789,12 +1789,12 @@
         {
           "hora": "12:00",
           "fecha": "2027-01-01",
-          "wm2": 758
+          "wm2": 759
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-01",
-          "wm2": 926
+          "wm2": 929
         },
         {
           "hora": "14:00",
@@ -1804,97 +1804,97 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 1027
+          "wm2": 1020
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 956
+          "wm2": 938
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 831
+          "wm2": 789
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 630
+          "wm2": 596
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 406
+          "wm2": 385
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 196
+          "wm2": 187
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-01",
-          "wm2": 30
+          "wm2": 28
         },
         {
           "hora": "08:00",
           "fecha": "2027-01-02",
-          "wm2": 63
+          "wm2": 47
         },
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 211
+          "wm2": 169
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 359
+          "wm2": 321
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 507
+          "wm2": 488
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 680
+          "wm2": 661
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 856
+          "wm2": 822
         },
         {
           "hora": "14:00",
           "fecha": "2027-01-02",
-          "wm2": 952
+          "wm2": 916
         },
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 910
+          "wm2": 906
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 777
+          "wm2": 815
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 624
+          "wm2": 679
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 479
+          "wm2": 515
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 325
+          "wm2": 336
         },
         {
           "hora": "20:00",
@@ -1913,13 +1913,13 @@
       "ciudad": "Santiago",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 19,
           "t_max": 32,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
-          "mm_max_historico": 15.3,
-          "lluvia_fuerte_pct": 1,
+          "mm_max_historico": 8.9,
+          "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
           "nubosidad": 51,
@@ -1928,15 +1928,15 @@
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 31.1,
-            "gfs_seamless": 34.3,
+            "ecmwf_ifs025": 31.0,
+            "gfs_seamless": 33.9,
             "icon_seamless": 32.9,
             "gem_seamless": 32.0,
-            "meteofrance_seamless": 32.4
+            "meteofrance_seamless": 31.7
           },
-          "med_tmax": 32.4,
+          "med_tmax": 32.0,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.1,
+          "acuerdo_modelos": 1.0,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [
@@ -1949,7 +1949,7 @@
           "confianza": 96
         },
         {
-          "fecha": "2027-01-02",
+          "fecha": "2027-01-03",
           "t_min": 18,
           "t_max": 29,
           "lluvia_mm": 0.0,
@@ -1958,59 +1958,59 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 34,
+          "nubosidad": 35,
           "nubosidad_desc": "Parcial",
           "radiacion_mj": 32.2,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 29.4,
-            "gfs_seamless": 32.7,
+            "ecmwf_ifs025": 28.9,
+            "gfs_seamless": 32.4,
             "icon_seamless": 28.5,
             "gem_seamless": 30.1,
-            "meteofrance_seamless": 28.4
+            "meteofrance_seamless": 28.8
           },
-          "med_tmax": 29.4,
+          "med_tmax": 28.9,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.6,
+          "acuerdo_modelos": 1.4,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
-          "confianza": 91
+          "confianza": 92
         },
         {
-          "fecha": "2027-01-03",
+          "fecha": "2027-01-04",
           "t_min": 16,
           "t_max": 31,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 2,
+          "prob_lluvia": 0,
           "mm_max_historico": 8.9,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 9,
+          "nubosidad": 5,
           "nubosidad_desc": "Despejado",
-          "radiacion_mj": 31.7,
+          "radiacion_mj": 32.0,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
             "ecmwf_ifs025": 30.4,
-            "gfs_seamless": 33.3,
+            "gfs_seamless": 32.7,
             "icon_seamless": 31.0,
             "gem_seamless": 29.6,
-            "meteofrance_seamless": 31.8
+            "meteofrance_seamless": 31.5
           },
           "med_tmax": 31.0,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.3,
+          "acuerdo_modelos": 1.0,
           "desc": "Parcial nublado",
           "icono": "⛅",
           "alertas": [],
-          "confianza": 91
+          "confianza": 92
         },
         {
-          "fecha": "2027-01-04",
-          "t_min": 17,
+          "fecha": "2027-01-05",
+          "t_min": 14,
           "t_max": 32,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
@@ -2018,21 +2018,21 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 18,
-          "nubosidad": 46,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 30.1,
+          "nubosidad": 56,
+          "nubosidad_desc": "Nuboso",
+          "radiacion_mj": 30.4,
           "sesgo_corregido": 0.0,
-          "postproceso_ia": false,
+          "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 30.4,
-            "gfs_seamless": 32.9,
+            "ecmwf_ifs025": 30.6,
+            "gfs_seamless": 31.8,
             "icon_seamless": 32.1,
             "gem_seamless": 31.2,
-            "meteofrance_seamless": 31.9
+            "meteofrance_seamless": 31.8
           },
-          "med_tmax": 31.9,
+          "med_tmax": 31.8,
           "n_modelos": 5,
-          "acuerdo_modelos": 0.8,
+          "acuerdo_modelos": 0.5,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [
@@ -2042,70 +2042,70 @@
               "icono": "🔥"
             }
           ],
-          "confianza": 90
-        },
-        {
-          "fecha": "2027-01-05",
-          "t_min": 17,
-          "t_max": 30,
-          "lluvia_mm": 0.0,
-          "prob_lluvia": 5,
-          "mm_max_historico": 8.9,
-          "lluvia_fuerte_pct": 0,
-          "prob_helada": 0,
-          "viento": 18,
-          "nubosidad": 40,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 29.5,
-          "sesgo_corregido": 0.0,
-          "postproceso_ia": false,
-          "modelos_tmax": {
-            "ecmwf_ifs025": 28.6,
-            "gfs_seamless": 33.4,
-            "icon_seamless": 26.8,
-            "gem_seamless": 31.2,
-            "meteofrance_seamless": 29.9
-          },
-          "med_tmax": 29.9,
-          "n_modelos": 4,
-          "acuerdo_modelos": 2.5,
-          "desc": "Nublado",
-          "icono": "☁️",
-          "alertas": [],
-          "confianza": 73
+          "confianza": 91
         },
         {
           "fecha": "2027-01-06",
-          "t_min": 16,
-          "t_max": 29,
+          "t_min": 17,
+          "t_max": 30,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 16,
+          "prob_lluvia": 6,
           "mm_max_historico": 0.9,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 19,
-          "nubosidad": 21,
-          "nubosidad_desc": "Despejado",
-          "radiacion_mj": 30.7,
+          "nubosidad": 47,
+          "nubosidad_desc": "Parcial",
+          "radiacion_mj": 29.9,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 29.0,
-            "gfs_seamless": 27.9,
+            "ecmwf_ifs025": 29.1,
+            "gfs_seamless": 33.9,
+            "icon_seamless": 26.8,
+            "gem_seamless": 31.2,
+            "meteofrance_seamless": 30.15
+          },
+          "med_tmax": 30.15,
+          "n_modelos": 4,
+          "acuerdo_modelos": 2.6,
+          "desc": "Nublado",
+          "icono": "☁️",
+          "alertas": [],
+          "confianza": 72
+        },
+        {
+          "fecha": "2027-01-07",
+          "t_min": 16,
+          "t_max": 29,
+          "lluvia_mm": 0.0,
+          "prob_lluvia": 13,
+          "mm_max_historico": 0.9,
+          "lluvia_fuerte_pct": 0,
+          "prob_helada": 0,
+          "viento": 19,
+          "nubosidad": 19,
+          "nubosidad_desc": "Despejado",
+          "radiacion_mj": 30.2,
+          "sesgo_corregido": 0.0,
+          "postproceso_ia": false,
+          "modelos_tmax": {
+            "ecmwf_ifs025": 28.8,
+            "gfs_seamless": 26.7,
             "icon_seamless": 28.6,
             "gem_seamless": 28.0,
             "meteofrance_seamless": 28.3
           },
           "med_tmax": 28.3,
           "n_modelos": 4,
-          "acuerdo_modelos": 0.4,
+          "acuerdo_modelos": 0.8,
           "desc": "Parcial nublado",
           "icono": "⛅",
           "alertas": [],
-          "confianza": 77
+          "confianza": 76
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 16,
           "t_max": 29,
           "lluvia_mm": 0.0,
@@ -2121,14 +2121,14 @@
           "postproceso_ia": false,
           "modelos_tmax": {
             "ecmwf_ifs025": 30.4,
-            "gfs_seamless": 29.4,
+            "gfs_seamless": 28.8,
             "icon_seamless": 28.0,
             "gem_seamless": 28.2,
-            "meteofrance_seamless": 28.799999999999997
+            "meteofrance_seamless": 28.5
           },
-          "med_tmax": 28.799999999999997,
+          "med_tmax": 28.5,
           "n_modelos": 4,
-          "acuerdo_modelos": 1.0,
+          "acuerdo_modelos": 0.9,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
@@ -2170,7 +2170,7 @@
         {
           "hora": "13:00",
           "fecha": "2027-01-01",
-          "wm2": 1020
+          "wm2": 1019
         },
         {
           "hora": "14:00",
@@ -2180,22 +2180,22 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 1040
+          "wm2": 1044
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 944
+          "wm2": 954
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 803
+          "wm2": 813
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 629
+          "wm2": 634
         },
         {
           "hora": "19:00",
@@ -2205,12 +2205,12 @@
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 226
+          "wm2": 224
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-01",
-          "wm2": 43
+          "wm2": 42
         },
         {
           "hora": "07:00",
@@ -2220,17 +2220,17 @@
         {
           "hora": "08:00",
           "fecha": "2027-01-02",
-          "wm2": 112
+          "wm2": 117
         },
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 316
+          "wm2": 326
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 533
+          "wm2": 539
         },
         {
           "hora": "11:00",
@@ -2240,12 +2240,12 @@
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 897
+          "wm2": 894
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 1006
+          "wm2": 1004
         },
         {
           "hora": "14:00",
@@ -2255,27 +2255,27 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 1026
+          "wm2": 1031
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 934
+          "wm2": 945
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 797
+          "wm2": 809
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 626
+          "wm2": 633
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 430
+          "wm2": 433
         },
         {
           "hora": "20:00",
@@ -2294,30 +2294,30 @@
       "ciudad": "Talca",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 15,
           "t_max": 33,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
-          "mm_max_historico": 3.6,
+          "mm_max_historico": 1.7,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 19,
           "nubosidad": 65,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 29.6,
+          "radiacion_mj": 29.7,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 32.9,
-            "gfs_seamless": 37.0,
+            "ecmwf_ifs025": 32.6,
+            "gfs_seamless": 36.3,
             "icon_seamless": 32.3,
             "gem_seamless": 29.3,
-            "meteofrance_seamless": 33.7
+            "meteofrance_seamless": 33.6
           },
-          "med_tmax": 32.9,
+          "med_tmax": 32.6,
           "n_modelos": 5,
-          "acuerdo_modelos": 2.5,
+          "acuerdo_modelos": 2.3,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [
@@ -2327,72 +2327,36 @@
               "icono": "🔥"
             }
           ],
-          "confianza": 90
+          "confianza": 91
         },
         {
-          "fecha": "2027-01-02",
-          "t_min": 13,
-          "t_max": 31,
+          "fecha": "2027-01-03",
+          "t_min": 15,
+          "t_max": 30,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
           "mm_max_historico": 1.7,
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 19,
-          "nubosidad": 41,
+          "nubosidad": 37,
           "nubosidad_desc": "Parcial",
           "radiacion_mj": 31.5,
           "sesgo_corregido": 0.0,
-          "postproceso_ia": true,
+          "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 30.7,
-            "gfs_seamless": 35.4,
+            "ecmwf_ifs025": 30.2,
+            "gfs_seamless": 35.3,
             "icon_seamless": 28.5,
             "gem_seamless": 28.3,
-            "meteofrance_seamless": 32.0
+            "meteofrance_seamless": 32.9
           },
-          "med_tmax": 30.7,
+          "med_tmax": 30.2,
           "n_modelos": 5,
-          "acuerdo_modelos": 2.6,
+          "acuerdo_modelos": 2.7,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
-          "confianza": 87
-        },
-        {
-          "fecha": "2027-01-03",
-          "t_min": 16,
-          "t_max": 32,
-          "lluvia_mm": 0.0,
-          "prob_lluvia": 1,
-          "mm_max_historico": 1.7,
-          "lluvia_fuerte_pct": 0,
-          "prob_helada": 0,
-          "viento": 19,
-          "nubosidad": 3,
-          "nubosidad_desc": "Despejado",
-          "radiacion_mj": 31.4,
-          "sesgo_corregido": 0.0,
-          "postproceso_ia": false,
-          "modelos_tmax": {
-            "ecmwf_ifs025": 31.5,
-            "gfs_seamless": 35.8,
-            "icon_seamless": 32.4,
-            "gem_seamless": 28.7,
-            "meteofrance_seamless": 33.4
-          },
-          "med_tmax": 32.4,
-          "n_modelos": 5,
-          "acuerdo_modelos": 2.3,
-          "desc": "Despejado",
-          "icono": "☀️",
-          "alertas": [
-            {
-              "tipo": "calor",
-              "txt": "Calor extremo",
-              "icono": "🔥"
-            }
-          ],
           "confianza": 86
         },
         {
@@ -2405,21 +2369,57 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 19,
-          "nubosidad": 60,
-          "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 29.2,
+          "nubosidad": 4,
+          "nubosidad_desc": "Despejado",
+          "radiacion_mj": 31.4,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 32.0,
-            "gfs_seamless": 36.9,
+            "ecmwf_ifs025": 31.5,
+            "gfs_seamless": 35.3,
             "icon_seamless": 32.4,
-            "gem_seamless": 29.2,
-            "meteofrance_seamless": 34.1
+            "gem_seamless": 28.7,
+            "meteofrance_seamless": 33.6
           },
           "med_tmax": 32.4,
           "n_modelos": 5,
-          "acuerdo_modelos": 2.5,
+          "acuerdo_modelos": 2.2,
+          "desc": "Despejado",
+          "icono": "☀️",
+          "alertas": [
+            {
+              "tipo": "calor",
+              "txt": "Calor extremo",
+              "icono": "🔥"
+            }
+          ],
+          "confianza": 86
+        },
+        {
+          "fecha": "2027-01-05",
+          "t_min": 16,
+          "t_max": 32,
+          "lluvia_mm": 0.0,
+          "prob_lluvia": 0,
+          "mm_max_historico": 1.7,
+          "lluvia_fuerte_pct": 0,
+          "prob_helada": 0,
+          "viento": 19,
+          "nubosidad": 45,
+          "nubosidad_desc": "Parcial",
+          "radiacion_mj": 28.5,
+          "sesgo_corregido": 0.0,
+          "postproceso_ia": false,
+          "modelos_tmax": {
+            "ecmwf_ifs025": 32.2,
+            "gfs_seamless": 36.4,
+            "icon_seamless": 32.4,
+            "gem_seamless": 29.2,
+            "meteofrance_seamless": 34.2
+          },
+          "med_tmax": 32.4,
+          "n_modelos": 5,
+          "acuerdo_modelos": 2.4,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [
@@ -2429,37 +2429,7 @@
               "icono": "🔥"
             }
           ],
-          "confianza": 82
-        },
-        {
-          "fecha": "2027-01-05",
-          "t_min": 15,
-          "t_max": 29,
-          "lluvia_mm": 0.0,
-          "prob_lluvia": 2,
-          "mm_max_historico": 1.7,
-          "lluvia_fuerte_pct": 0,
-          "prob_helada": 0,
-          "viento": 19,
-          "nubosidad": 32,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 28.3,
-          "sesgo_corregido": 0.0,
-          "postproceso_ia": false,
-          "modelos_tmax": {
-            "ecmwf_ifs025": 28.2,
-            "gfs_seamless": 35.8,
-            "icon_seamless": 28.5,
-            "gem_seamless": 28.0,
-            "meteofrance_seamless": 28.35
-          },
-          "med_tmax": 28.35,
-          "n_modelos": 4,
-          "acuerdo_modelos": 3.3,
-          "desc": "Parcial nublado",
-          "icono": "⛅",
-          "alertas": [],
-          "confianza": 69
+          "confianza": 83
         },
         {
           "fecha": "2027-01-06",
@@ -2471,28 +2441,58 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 19,
-          "nubosidad": 32,
+          "nubosidad": 34,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 29.9,
+          "radiacion_mj": 28.4,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 30.1,
-            "gfs_seamless": 31.5,
+            "ecmwf_ifs025": 30.8,
+            "gfs_seamless": 35.9,
+            "icon_seamless": 28.5,
+            "gem_seamless": 28.0,
+            "meteofrance_seamless": 29.65
+          },
+          "med_tmax": 29.65,
+          "n_modelos": 4,
+          "acuerdo_modelos": 3.1,
+          "desc": "Parcial nublado",
+          "icono": "⛅",
+          "alertas": [],
+          "confianza": 70
+        },
+        {
+          "fecha": "2027-01-07",
+          "t_min": 15,
+          "t_max": 30,
+          "lluvia_mm": 0.0,
+          "prob_lluvia": 5,
+          "mm_max_historico": 1.7,
+          "lluvia_fuerte_pct": 0,
+          "prob_helada": 0,
+          "viento": 19,
+          "nubosidad": 33,
+          "nubosidad_desc": "Parcial",
+          "radiacion_mj": 30.3,
+          "sesgo_corregido": 0.0,
+          "postproceso_ia": false,
+          "modelos_tmax": {
+            "ecmwf_ifs025": 30.2,
+            "gfs_seamless": 31.7,
             "icon_seamless": 30.0,
             "gem_seamless": 26.5,
-            "meteofrance_seamless": 30.05
+            "meteofrance_seamless": 30.1
           },
-          "med_tmax": 30.05,
+          "med_tmax": 30.1,
           "n_modelos": 4,
-          "acuerdo_modelos": 1.8,
+          "acuerdo_modelos": 1.9,
           "desc": "Parcial nublado",
           "icono": "⛅",
           "alertas": [],
           "confianza": 71
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 15,
           "t_max": 31,
           "lluvia_mm": 0.0,
@@ -2501,25 +2501,25 @@
           "lluvia_fuerte_pct": 0,
           "prob_helada": 0,
           "viento": 19,
-          "nubosidad": 33,
+          "nubosidad": 30,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 30.9,
+          "radiacion_mj": 31.1,
           "sesgo_corregido": 0.1,
           "postproceso_ia": false,
           "modelos_tmax": {
             "ecmwf_ifs025": 29.8,
-            "gfs_seamless": 32.4,
+            "gfs_seamless": 30.5,
             "icon_seamless": 30.6,
             "gem_seamless": 27.5,
-            "meteofrance_seamless": 30.200000000000003
+            "meteofrance_seamless": 30.15
           },
-          "med_tmax": 30.200000000000003,
+          "med_tmax": 30.15,
           "n_modelos": 4,
-          "acuerdo_modelos": 1.8,
+          "acuerdo_modelos": 1.3,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
-          "confianza": 67
+          "confianza": 70
         }
       ],
       "metodo": "ensemble de 5 modelos atmosféricos + modelo propio",
@@ -2557,7 +2557,7 @@
         {
           "hora": "13:00",
           "fecha": "2027-01-01",
-          "wm2": 910
+          "wm2": 909
         },
         {
           "hora": "14:00",
@@ -2567,37 +2567,37 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 978
+          "wm2": 985
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 915
+          "wm2": 923
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 803
+          "wm2": 810
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 637
+          "wm2": 642
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 443
+          "wm2": 446
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 245
+          "wm2": 246
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-01",
-          "wm2": 60
+          "wm2": 61
         },
         {
           "hora": "07:00",
@@ -2612,67 +2612,67 @@
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 311
+          "wm2": 312
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 514
+          "wm2": 518
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 704
+          "wm2": 710
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 863
+          "wm2": 867
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 979
+          "wm2": 978
         },
         {
           "hora": "14:00",
           "fecha": "2027-01-02",
-          "wm2": 1038
+          "wm2": 1032
         },
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 1029
+          "wm2": 1023
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 964
+          "wm2": 958
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 840
+          "wm2": 834
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 655
+          "wm2": 656
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 446
+          "wm2": 452
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-02",
-          "wm2": 242
+          "wm2": 248
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-02",
-          "wm2": 60
+          "wm2": 61
         }
       ]
     },
@@ -2681,7 +2681,7 @@
       "ciudad": "Concepción",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 12,
           "t_max": 26,
           "lluvia_mm": 0.0,
@@ -2711,37 +2711,37 @@
           "confianza": 92
         },
         {
-          "fecha": "2027-01-02",
-          "t_min": 13,
-          "t_max": 20,
+          "fecha": "2027-01-03",
+          "t_min": 12,
+          "t_max": 19,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
-          "mm_max_historico": 14.3,
-          "lluvia_fuerte_pct": 0,
+          "mm_max_historico": 16.0,
+          "lluvia_fuerte_pct": 1,
           "prob_helada": 0,
           "viento": 22,
-          "nubosidad": 62,
+          "nubosidad": 54,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 27.4,
+          "radiacion_mj": 28.3,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 22.2,
-            "gfs_seamless": 22.4,
+            "ecmwf_ifs025": 22.0,
+            "gfs_seamless": 22.5,
             "icon_seamless": 20.8,
             "gem_seamless": 23.1,
-            "meteofrance_seamless": 22.9
+            "meteofrance_seamless": 23.6
           },
-          "med_tmax": 22.4,
+          "med_tmax": 22.5,
           "n_modelos": 5,
-          "acuerdo_modelos": 0.8,
+          "acuerdo_modelos": 1.0,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
-          "confianza": 95
+          "confianza": 94
         },
         {
-          "fecha": "2027-01-03",
+          "fecha": "2027-01-04",
           "t_min": 11,
           "t_max": 20,
           "lluvia_mm": 0.0,
@@ -2749,20 +2749,20 @@
           "mm_max_historico": 16.0,
           "lluvia_fuerte_pct": 1,
           "prob_helada": 0,
-          "viento": 22,
+          "viento": 23,
           "nubosidad": 43,
           "nubosidad_desc": "Parcial",
-          "radiacion_mj": 31.7,
+          "radiacion_mj": 30.8,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 23.0,
-            "gfs_seamless": 23.3,
+            "gfs_seamless": 22.5,
             "icon_seamless": 21.9,
             "gem_seamless": 22.3,
-            "meteofrance_seamless": 24.9
+            "meteofrance_seamless": 24.7
           },
-          "med_tmax": 23.0,
+          "med_tmax": 22.5,
           "n_modelos": 5,
           "acuerdo_modelos": 1.0,
           "desc": "Nublado",
@@ -2771,8 +2771,8 @@
           "confianza": 92
         },
         {
-          "fecha": "2027-01-04",
-          "t_min": 11,
+          "fecha": "2027-01-05",
+          "t_min": 14,
           "t_max": 23,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
@@ -2780,28 +2780,28 @@
           "lluvia_fuerte_pct": 1,
           "prob_helada": 0,
           "viento": 23,
-          "nubosidad": 64,
+          "nubosidad": 61,
           "nubosidad_desc": "Nuboso",
           "radiacion_mj": 28.0,
           "sesgo_corregido": 0.0,
-          "postproceso_ia": true,
+          "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 22.5,
-            "gfs_seamless": 23.9,
+            "ecmwf_ifs025": 23.0,
+            "gfs_seamless": 24.1,
             "icon_seamless": 20.2,
             "gem_seamless": 22.9,
-            "meteofrance_seamless": 22.9
+            "meteofrance_seamless": 23.0
           },
-          "med_tmax": 22.9,
+          "med_tmax": 23.0,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.2,
+          "acuerdo_modelos": 1.3,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 88
         },
         {
-          "fecha": "2027-01-05",
+          "fecha": "2027-01-06",
           "t_min": 12,
           "t_max": 20,
           "lluvia_mm": 0.0,
@@ -2809,84 +2809,84 @@
           "mm_max_historico": 16.0,
           "lluvia_fuerte_pct": 1,
           "prob_helada": 0,
-          "viento": 23,
-          "nubosidad": 50,
+          "viento": 22,
+          "nubosidad": 55,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 29.1,
+          "radiacion_mj": 28.4,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 22.6,
-            "gfs_seamless": 23.9,
+            "ecmwf_ifs025": 22.8,
+            "gfs_seamless": 23.5,
             "icon_seamless": 21.3,
             "gem_seamless": 21.5,
-            "meteofrance_seamless": 22.05
+            "meteofrance_seamless": 22.15
           },
-          "med_tmax": 22.05,
+          "med_tmax": 22.15,
           "n_modelos": 4,
-          "acuerdo_modelos": 1.0,
-          "desc": "—",
-          "icono": "•",
+          "acuerdo_modelos": 0.9,
+          "desc": "Nublado",
+          "icono": "☁️",
           "alertas": [],
           "confianza": 80
         },
         {
-          "fecha": "2027-01-06",
-          "t_min": 15,
+          "fecha": "2027-01-07",
+          "t_min": 14,
           "t_max": 22,
           "lluvia_mm": 0.0,
           "prob_lluvia": 12,
           "mm_max_historico": 16.0,
           "lluvia_fuerte_pct": 1,
           "prob_helada": 0,
-          "viento": 22,
-          "nubosidad": 32,
+          "viento": 23,
+          "nubosidad": 30,
           "nubosidad_desc": "Parcial",
           "radiacion_mj": 31.2,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 22.6,
-            "gfs_seamless": 21.7,
+            "ecmwf_ifs025": 22.2,
+            "gfs_seamless": 21.6,
             "icon_seamless": 21.2,
             "gem_seamless": 21.8,
-            "meteofrance_seamless": 21.75
+            "meteofrance_seamless": 21.700000000000003
           },
-          "med_tmax": 21.75,
+          "med_tmax": 21.700000000000003,
           "n_modelos": 4,
-          "acuerdo_modelos": 0.5,
+          "acuerdo_modelos": 0.4,
           "desc": "Niebla",
           "icono": "🌫️",
           "alertas": [],
-          "confianza": 77
+          "confianza": 78
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 13,
           "t_max": 23,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 5,
+          "prob_lluvia": 3,
           "mm_max_historico": 16.0,
           "lluvia_fuerte_pct": 1,
           "prob_helada": 0,
-          "viento": 23,
-          "nubosidad": 38,
-          "nubosidad_desc": "Parcial",
-          "radiacion_mj": 30.1,
+          "viento": 22,
+          "nubosidad": 22,
+          "nubosidad_desc": "Despejado",
+          "radiacion_mj": 31.6,
           "sesgo_corregido": 0.02,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 23.8,
-            "gfs_seamless": 23.0,
+            "ecmwf_ifs025": 24.0,
+            "gfs_seamless": 22.7,
             "icon_seamless": 23.1,
             "gem_seamless": 22.5,
-            "meteofrance_seamless": 23.05
+            "meteofrance_seamless": 22.9
           },
-          "med_tmax": 23.05,
+          "med_tmax": 22.9,
           "n_modelos": 4,
-          "acuerdo_modelos": 0.5,
-          "desc": "—",
-          "icono": "•",
+          "acuerdo_modelos": 0.6,
+          "desc": "Parcial nublado",
+          "icono": "⛅",
           "alertas": [],
           "confianza": 73
         }
@@ -2921,12 +2921,12 @@
         {
           "hora": "12:00",
           "fecha": "2027-01-01",
-          "wm2": 836
+          "wm2": 835
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-01",
-          "wm2": 914
+          "wm2": 912
         },
         {
           "hora": "14:00",
@@ -2936,37 +2936,37 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 917
+          "wm2": 921
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 846
+          "wm2": 855
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 729
+          "wm2": 744
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 571
+          "wm2": 594
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 396
+          "wm2": 421
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 225
+          "wm2": 243
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-01",
-          "wm2": 68
+          "wm2": 74
         },
         {
           "hora": "07:00",
@@ -2976,32 +2976,32 @@
         {
           "hora": "08:00",
           "fecha": "2027-01-02",
-          "wm2": 58
+          "wm2": 63
         },
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 180
+          "wm2": 194
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 340
+          "wm2": 364
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 518
+          "wm2": 549
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 700
+          "wm2": 727
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 868
+          "wm2": 881
         },
         {
           "hora": "14:00",
@@ -3011,37 +3011,37 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 986
+          "wm2": 979
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 929
+          "wm2": 922
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 821
+          "wm2": 815
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 657
+          "wm2": 637
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 464
+          "wm2": 434
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-02",
-          "wm2": 267
+          "wm2": 243
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-02",
-          "wm2": 81
+          "wm2": 74
         }
       ]
     },
@@ -3050,13 +3050,13 @@
       "ciudad": "Puerto Montt",
       "dias": [
         {
-          "fecha": "2027-01-01",
+          "fecha": "2027-01-02",
           "t_min": 11,
           "t_max": 20,
           "lluvia_mm": 0.0,
           "prob_lluvia": 0,
           "mm_max_historico": 37.7,
-          "lluvia_fuerte_pct": 8,
+          "lluvia_fuerte_pct": 7,
           "prob_helada": 0,
           "viento": 22,
           "nubosidad": 22,
@@ -3065,28 +3065,28 @@
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 20.8,
-            "gfs_seamless": 22.1,
+            "ecmwf_ifs025": 21.0,
+            "gfs_seamless": 22.0,
             "icon_seamless": 22.5,
             "gem_seamless": 22.3,
             "meteofrance_seamless": 21.0
           },
-          "med_tmax": 22.1,
+          "med_tmax": 22.0,
           "n_modelos": 5,
-          "acuerdo_modelos": 0.7,
+          "acuerdo_modelos": 0.6,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 96
         },
         {
-          "fecha": "2027-01-02",
+          "fecha": "2027-01-03",
           "t_min": 11,
           "t_max": 20,
           "lluvia_mm": 0.0,
-          "prob_lluvia": 1,
-          "mm_max_historico": 37.7,
-          "lluvia_fuerte_pct": 7,
+          "prob_lluvia": 2,
+          "mm_max_historico": 45.5,
+          "lluvia_fuerte_pct": 8,
           "prob_helada": 0,
           "viento": 22,
           "nubosidad": 10,
@@ -3096,174 +3096,174 @@
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 20.8,
-            "gfs_seamless": 24.2,
+            "gfs_seamless": 23.9,
             "icon_seamless": 22.9,
             "gem_seamless": 22.4,
-            "meteofrance_seamless": 21.5
+            "meteofrance_seamless": 21.4
           },
           "med_tmax": 22.4,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.2,
+          "acuerdo_modelos": 1.1,
           "desc": "Mayormente despejado",
           "icono": "🌤️",
           "alertas": [],
           "confianza": 93
         },
         {
-          "fecha": "2027-01-03",
+          "fecha": "2027-01-04",
           "t_min": 9,
           "t_max": 23,
           "lluvia_mm": 0.0,
           "prob_lluvia": 3,
           "mm_max_historico": 45.5,
-          "lluvia_fuerte_pct": 8,
+          "lluvia_fuerte_pct": 7,
           "prob_helada": 0,
           "viento": 22,
-          "nubosidad": 18,
+          "nubosidad": 17,
           "nubosidad_desc": "Despejado",
           "radiacion_mj": 32.6,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
             "ecmwf_ifs025": 23.6,
-            "gfs_seamless": 29.2,
+            "gfs_seamless": 28.9,
             "icon_seamless": 25.1,
             "gem_seamless": 25.9,
-            "meteofrance_seamless": 24.5
+            "meteofrance_seamless": 24.9
           },
           "med_tmax": 25.1,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.9,
+          "acuerdo_modelos": 1.8,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
           "confianza": 88
         },
         {
-          "fecha": "2027-01-04",
+          "fecha": "2027-01-05",
           "t_min": 12,
           "t_max": 23,
           "lluvia_mm": 0.0,
           "prob_lluvia": 3,
           "mm_max_historico": 45.5,
-          "lluvia_fuerte_pct": 7,
+          "lluvia_fuerte_pct": 8,
           "prob_helada": 0,
           "viento": 22,
-          "nubosidad": 46,
+          "nubosidad": 39,
           "nubosidad_desc": "Parcial",
           "radiacion_mj": 30.8,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 23.0,
+            "ecmwf_ifs025": 23.5,
             "gfs_seamless": 27.1,
             "icon_seamless": 25.9,
             "gem_seamless": 26.3,
-            "meteofrance_seamless": 25.9
+            "meteofrance_seamless": 25.5
           },
           "med_tmax": 25.9,
           "n_modelos": 5,
-          "acuerdo_modelos": 1.4,
+          "acuerdo_modelos": 1.2,
           "desc": "Nublado",
           "icono": "☁️",
           "alertas": [],
-          "confianza": 87
+          "confianza": 88
         },
         {
-          "fecha": "2027-01-05",
+          "fecha": "2027-01-06",
           "t_min": 13,
           "t_max": 20,
-          "lluvia_mm": 2.1,
+          "lluvia_mm": 1.9,
           "prob_lluvia": 22,
           "mm_max_historico": 45.5,
           "lluvia_fuerte_pct": 8,
           "prob_helada": 0,
-          "viento": 22,
-          "nubosidad": 83,
-          "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 21.0,
+          "viento": 21,
+          "nubosidad": 86,
+          "nubosidad_desc": "Cubierto",
+          "radiacion_mj": 21.1,
           "sesgo_corregido": 0.0,
           "postproceso_ia": true,
           "modelos_tmax": {
-            "ecmwf_ifs025": 20.8,
-            "gfs_seamless": 25.7,
+            "ecmwf_ifs025": 21.1,
+            "gfs_seamless": 26.6,
             "icon_seamless": 21.2,
             "gem_seamless": 25.2,
             "meteofrance_seamless": 23.2
           },
           "med_tmax": 23.2,
           "n_modelos": 4,
-          "acuerdo_modelos": 2.2,
+          "acuerdo_modelos": 2.4,
           "desc": "—",
           "icono": "•",
           "alertas": [],
-          "confianza": 74
+          "confianza": 73
         },
         {
-          "fecha": "2027-01-06",
+          "fecha": "2027-01-07",
           "t_min": 15,
           "t_max": 21,
-          "lluvia_mm": 6.6,
+          "lluvia_mm": 6.4,
           "prob_lluvia": 68,
           "mm_max_historico": 45.5,
-          "lluvia_fuerte_pct": 8,
+          "lluvia_fuerte_pct": 7,
           "prob_helada": 0,
           "viento": 21,
-          "nubosidad": 74,
+          "nubosidad": 79,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 20.0,
+          "radiacion_mj": 18.5,
           "sesgo_corregido": 0.0,
           "postproceso_ia": false,
           "modelos_tmax": {
-            "ecmwf_ifs025": 20.8,
-            "gfs_seamless": 21.2,
+            "ecmwf_ifs025": 21.3,
+            "gfs_seamless": 22.7,
             "icon_seamless": 18.3,
             "gem_seamless": 20.9,
-            "meteofrance_seamless": 20.85
+            "meteofrance_seamless": 21.1
           },
-          "med_tmax": 20.85,
+          "med_tmax": 21.1,
           "n_modelos": 4,
-          "acuerdo_modelos": 1.2,
+          "acuerdo_modelos": 1.6,
           "desc": "—",
           "icono": "•",
           "alertas": [
             {
               "tipo": "lluvia",
-              "txt": "Lluvia probable (~7mm)",
+              "txt": "Lluvia probable (~6mm)",
               "icono": "🌧️"
             }
           ],
-          "confianza": 74
+          "confianza": 72
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2027-01-08",
           "t_min": 13,
           "t_max": 20,
           "lluvia_mm": 2.9,
-          "prob_lluvia": 45,
+          "prob_lluvia": 47,
           "mm_max_historico": 45.5,
-          "lluvia_fuerte_pct": 7,
+          "lluvia_fuerte_pct": 6,
           "prob_helada": 0,
           "viento": 21,
-          "nubosidad": 67,
+          "nubosidad": 68,
           "nubosidad_desc": "Nuboso",
-          "radiacion_mj": 23.3,
+          "radiacion_mj": 23.4,
           "sesgo_corregido": -0.24,
           "postproceso_ia": false,
           "modelos_tmax": {
             "ecmwf_ifs025": 18.9,
-            "gfs_seamless": 21.4,
+            "gfs_seamless": 21.8,
             "icon_seamless": 17.3,
             "gem_seamless": 19.4,
             "meteofrance_seamless": 19.15
           },
           "med_tmax": 19.15,
           "n_modelos": 4,
-          "acuerdo_modelos": 1.5,
-          "desc": "Llovizna leve",
-          "icono": "🌦️",
+          "acuerdo_modelos": 1.6,
+          "desc": "—",
+          "icono": "•",
           "alertas": [],
-          "confianza": 69
+          "confianza": 68
         }
       ],
       "metodo": "ensemble de 5 modelos atmosféricos + modelo propio",
@@ -3311,37 +3311,37 @@
         {
           "hora": "15:00",
           "fecha": "2027-01-01",
-          "wm2": 872
+          "wm2": 876
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-01",
-          "wm2": 867
+          "wm2": 876
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-01",
-          "wm2": 796
+          "wm2": 806
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-01",
-          "wm2": 656
+          "wm2": 663
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-01",
-          "wm2": 478
+          "wm2": 482
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-01",
-          "wm2": 291
+          "wm2": 293
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-01",
-          "wm2": 112
+          "wm2": 113
         },
         {
           "hora": "22:00",
@@ -3356,72 +3356,72 @@
         {
           "hora": "08:00",
           "fecha": "2027-01-02",
-          "wm2": 102
+          "wm2": 107
         },
         {
           "hora": "09:00",
           "fecha": "2027-01-02",
-          "wm2": 250
+          "wm2": 256
         },
         {
           "hora": "10:00",
           "fecha": "2027-01-02",
-          "wm2": 419
+          "wm2": 415
         },
         {
           "hora": "11:00",
           "fecha": "2027-01-02",
-          "wm2": 592
+          "wm2": 573
         },
         {
           "hora": "12:00",
           "fecha": "2027-01-02",
-          "wm2": 754
+          "wm2": 724
         },
         {
           "hora": "13:00",
           "fecha": "2027-01-02",
-          "wm2": 892
+          "wm2": 855
         },
         {
           "hora": "14:00",
           "fecha": "2027-01-02",
-          "wm2": 976
+          "wm2": 938
         },
         {
           "hora": "15:00",
           "fecha": "2027-01-02",
-          "wm2": 985
+          "wm2": 959
         },
         {
           "hora": "16:00",
           "fecha": "2027-01-02",
-          "wm2": 930
+          "wm2": 918
         },
         {
           "hora": "17:00",
           "fecha": "2027-01-02",
-          "wm2": 827
+          "wm2": 820
         },
         {
           "hora": "18:00",
           "fecha": "2027-01-02",
-          "wm2": 668
+          "wm2": 674
         },
         {
           "hora": "19:00",
           "fecha": "2027-01-02",
-          "wm2": 481
+          "wm2": 494
         },
         {
           "hora": "20:00",
           "fecha": "2027-01-02",
-          "wm2": 292
+          "wm2": 304
         },
         {
           "hora": "21:00",
           "fecha": "2027-01-02",
-          "wm2": 112
+          "wm2": 117
         },
         {
           "hora": "22:00",
@@ -3435,83 +3435,78 @@
     "Arica–Parinacota": {
       "estacion": "SCAR",
       "ciudad": "Arica",
-      "temperatura": 29.0,
-      "condicion": "Despejado",
-      "humedad": 66,
-      "hora": "17:00:00"
+      "temperatura": 26.0,
+      "condicion": "Nublado",
+      "humedad": 84,
+      "hora": "22:00:00"
     },
     "Tarapacá (Iquique)": {
       "estacion": "SCDA",
       "ciudad": "Iquique",
-      "temperatura": 28.0,
-      "condicion": "Nubosidad parcial",
-      "humedad": 66,
-      "hora": "17:00:00"
+      "temperatura": 26.0,
+      "condicion": "Nublado",
+      "humedad": 74,
+      "hora": "22:00:00"
     },
     "Antofagasta": {
       "estacion": "SCFA",
       "ciudad": "Antofagasta",
-      "temperatura": 26.0,
-      "condicion": "Nubosidad parcial",
-      "humedad": 70,
-      "hora": "17:00:00"
+      "temperatura": 24.0,
+      "condicion": "Nublado",
+      "humedad": 78,
+      "hora": "22:00:00"
     },
     "Atacama (Copiapó)": {
       "estacion": "SCAT",
       "ciudad": "Caldera",
-      "temperatura": 25.0,
+      "temperatura": 21.0,
       "condicion": "Despejado",
-      "humedad": 61,
-      "hora": "17:00:00"
+      "humedad": 73,
+      "hora": "21:00:00"
     },
     "Coquimbo (La Serena)": {
       "estacion": "SCSE",
       "ciudad": "La Serena/Coquimbo",
-      "temperatura": 22.0,
-      "condicion": "Nublado",
-      "humedad": 73,
-      "hora": "17:00:00"
+      "temperatura": 20.0,
+      "condicion": "Despejado",
+      "humedad": 83,
+      "hora": "22:00:00"
     },
     "Valparaíso–Metropolitana": {
       "estacion": "SCEL",
       "ciudad": "Santiago Poniente",
-      "temperatura": 31.0,
+      "temperatura": 24.0,
       "condicion": "Despejado",
-      "humedad": 40,
-      "hora": "17:00:00"
+      "humedad": 57,
+      "hora": "22:00:00"
     },
     "Maule–Ñuble": {
       "estacion": "SCIC",
       "ciudad": "Curicó",
-      "temperatura": 32.0,
+      "temperatura": 24.0,
       "condicion": "Despejado",
-      "humedad": 34,
-      "hora": "17:00:00"
+      "humedad": 57,
+      "hora": "22:00:00"
     },
     "Biobío–Araucanía": {
       "estacion": "SCIE",
       "ciudad": "Concepción",
-      "temperatura": 19.0,
-      "condicion": "Cubierto",
-      "humedad": 78,
-      "hora": "17:00:00"
+      "temperatura": 17.0,
+      "condicion": "Nublado",
+      "humedad": 88,
+      "hora": "22:00:00"
     },
     "Los Lagos–Aysén": {
       "estacion": "SCTE",
       "ciudad": "Puerto Montt",
-      "temperatura": 23.0,
+      "temperatura": 17.0,
       "condicion": "Despejado",
-      "humedad": 57,
-      "hora": "17:00:00"
+      "humedad": 77,
+      "hora": "22:00:00"
     }
   },
   "obs_diarias": {
     "Arica–Parinacota": {
-      "2026-12-13": {
-        "t_max_obs": 27.0,
-        "t_min_obs": 25.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 24.0,
         "t_min_obs": 24.0,
@@ -3606,14 +3601,14 @@
         "t_max_obs": 29.0,
         "t_min_obs": 26.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 26.0,
+        "t_min_obs": 26.0,
+        "n": 1
       }
     },
     "Tarapacá (Iquique)": {
-      "2026-12-13": {
-        "t_max_obs": 27.0,
-        "t_min_obs": 25.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 23.0,
         "t_min_obs": 23.0,
@@ -3708,14 +3703,14 @@
         "t_max_obs": 28.0,
         "t_min_obs": 26.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 26.0,
+        "t_min_obs": 26.0,
+        "n": 1
       }
     },
     "Antofagasta": {
-      "2026-12-13": {
-        "t_max_obs": 25.0,
-        "t_min_obs": 23.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 22.0,
         "t_min_obs": 22.0,
@@ -3810,14 +3805,14 @@
         "t_max_obs": 26.0,
         "t_min_obs": 24.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 24.0,
+        "t_min_obs": 24.0,
+        "n": 1
       }
     },
     "Atacama (Copiapó)": {
-      "2026-12-13": {
-        "t_max_obs": 22.0,
-        "t_min_obs": 20.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 18.0,
         "t_min_obs": 18.0,
@@ -3912,14 +3907,14 @@
         "t_max_obs": 25.0,
         "t_min_obs": 19.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 21.0,
+        "t_min_obs": 21.0,
+        "n": 1
       }
     },
     "Coquimbo (La Serena)": {
-      "2026-12-13": {
-        "t_max_obs": 24.0,
-        "t_min_obs": 19.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 16.0,
         "t_min_obs": 16.0,
@@ -4014,14 +4009,14 @@
         "t_max_obs": 22.0,
         "t_min_obs": 19.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 20.0,
+        "t_min_obs": 20.0,
+        "n": 1
       }
     },
     "Valparaíso–Metropolitana": {
-      "2026-12-13": {
-        "t_max_obs": 20.0,
-        "t_min_obs": 14.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 10.0,
         "t_min_obs": 10.0,
@@ -4116,14 +4111,14 @@
         "t_max_obs": 31.0,
         "t_min_obs": 21.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 24.0,
+        "t_min_obs": 24.0,
+        "n": 1
       }
     },
     "Maule–Ñuble": {
-      "2026-12-13": {
-        "t_max_obs": 23.0,
-        "t_min_obs": 16.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 11.0,
         "t_min_obs": 11.0,
@@ -4218,14 +4213,14 @@
         "t_max_obs": 32.0,
         "t_min_obs": 20.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 24.0,
+        "t_min_obs": 24.0,
+        "n": 1
       }
     },
     "Biobío–Araucanía": {
-      "2026-12-13": {
-        "t_max_obs": 19.0,
-        "t_min_obs": 16.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 13.0,
         "t_min_obs": 13.0,
@@ -4320,14 +4315,14 @@
         "t_max_obs": 19.0,
         "t_min_obs": 15.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 17.0,
+        "t_min_obs": 17.0,
+        "n": 1
       }
     },
     "Los Lagos–Aysén": {
-      "2026-12-13": {
-        "t_max_obs": 17.0,
-        "t_min_obs": 15.0,
-        "n": 2
-      },
       "2026-12-14": {
         "t_max_obs": 12.0,
         "t_min_obs": 12.0,
@@ -4422,94 +4417,99 @@
         "t_max_obs": 23.0,
         "t_min_obs": 15.0,
         "n": 3
+      },
+      "2027-01-02": {
+        "t_max_obs": 17.0,
+        "t_min_obs": 17.0,
+        "n": 1
       }
     }
   },
   "clima_diagnostico": "ok: 9 regiones | modelos_clima.json existe: True | estaciones chilenas: 9 | verdad ERA5: 9 regiones",
   "clima_validacion": {
-    "n": 1458,
-    "ok2": 939,
-    "ok3": 1210,
-    "err_sum": 2640.799999999997
+    "n": 1467,
+    "ok2": 945,
+    "ok3": 1218,
+    "err_sum": 2656.4999999999973
   },
   "clima_marcador": {
     "Mi sistema": {
-      "n": 1458,
-      "err_sum": 2640.799999999997,
-      "ok2": 939
+      "n": 1467,
+      "err_sum": 2656.4999999999973,
+      "ok2": 945
     },
     "Ensemble (mediana)": {
-      "n": 1301,
-      "err_sum": 2497.0500000000015,
-      "ok2": 807
+      "n": 1310,
+      "err_sum": 2510.050000000002,
+      "ok2": 814
     },
     "ECMWF (europeo)": {
-      "n": 1301,
-      "err_sum": 3168.3000000000006,
-      "ok2": 647
+      "n": 1310,
+      "err_sum": 3185.600000000001,
+      "ok2": 653
     },
     "GFS (americano)": {
-      "n": 1301,
-      "err_sum": 3518.100000000005,
-      "ok2": 530
+      "n": 1310,
+      "err_sum": 3547.0000000000045,
+      "ok2": 534
     },
     "ICON (alemán)": {
-      "n": 1301,
-      "err_sum": 2636.8000000000047,
-      "ok2": 836
+      "n": 1310,
+      "err_sum": 2647.300000000005,
+      "ok2": 843
     },
     "GEM (canadiense)": {
-      "n": 1301,
-      "err_sum": 3137.999999999999,
-      "ok2": 595
+      "n": 1310,
+      "err_sum": 3149.6999999999985,
+      "ok2": 603
     },
     "MeteoFrance": {
-      "n": 1301,
-      "err_sum": 2497.0500000000015,
-      "ok2": 807
+      "n": 1310,
+      "err_sum": 2510.050000000002,
+      "ok2": 814
     }
   },
   "clima_tabla": [
     {
       "fuente": "Mi sistema",
-      "n": 1458,
+      "n": 1467,
       "error_medio": 1.81,
       "dentro_2c": 64
     },
     {
       "fuente": "Ensemble (mediana)",
-      "n": 1301,
+      "n": 1310,
       "error_medio": 1.92,
       "dentro_2c": 62
     },
     {
       "fuente": "MeteoFrance",
-      "n": 1301,
+      "n": 1310,
       "error_medio": 1.92,
       "dentro_2c": 62
     },
     {
       "fuente": "ICON (alemán)",
-      "n": 1301,
-      "error_medio": 2.03,
+      "n": 1310,
+      "error_medio": 2.02,
       "dentro_2c": 64
     },
     {
       "fuente": "GEM (canadiense)",
-      "n": 1301,
-      "error_medio": 2.41,
+      "n": 1310,
+      "error_medio": 2.4,
       "dentro_2c": 46
     },
     {
       "fuente": "ECMWF (europeo)",
-      "n": 1301,
-      "error_medio": 2.44,
+      "n": 1310,
+      "error_medio": 2.43,
       "dentro_2c": 50
     },
     {
       "fuente": "GFS (americano)",
-      "n": 1301,
-      "error_medio": 2.7,
+      "n": 1310,
+      "error_medio": 2.71,
       "dentro_2c": 41
     }
   ],
@@ -4517,7 +4517,6 @@
   "clima_sesgos": {
     "Arica–Parinacota": {
       "6": [
-        -0.7,
         0.2,
         -0.8,
         0.8,
@@ -4530,12 +4529,12 @@
         0.0,
         0.5,
         -1.0,
-        -1.4
+        -1.4,
+        -1.7
       ]
     },
     "Tarapacá (Iquique)": {
       "6": [
-        -2.9,
         -3.4,
         -3.1,
         -2.1,
@@ -4548,12 +4547,12 @@
         -2.1,
         -2.6,
         -3.4,
-        -3.4
+        -3.4,
+        -4.1
       ]
     },
     "Antofagasta": {
       "6": [
-        -0.9,
         -2.0,
         -0.6,
         -2.6,
@@ -4566,12 +4565,12 @@
         0.1,
         -2.4,
         -1.7,
-        -2.7
+        -2.7,
+        -2.0
       ]
     },
     "Atacama (Copiapó)": {
       "6": [
-        -1.2,
         0.6,
         -1.4,
         -2.7,
@@ -4584,12 +4583,12 @@
         -0.3,
         -0.5,
         -0.7,
-        0.4
+        0.4,
+        -0.4
       ]
     },
     "Coquimbo (La Serena)": {
       "6": [
-        -1.6,
         -3.8,
         -7.0,
         -3.4,
@@ -4602,12 +4601,12 @@
         -1.3,
         0.3,
         -0.3,
-        -0.3
+        -0.3,
+        -0.4
       ]
     },
     "Valparaíso–Metropolitana": {
       "6": [
-        -5.9,
         -2.0,
         -6.3,
         0.5,
@@ -4620,12 +4619,12 @@
         -2.4,
         -1.4,
         0.2,
-        2.4
+        2.4,
+        -2.8
       ]
     },
     "Maule–Ñuble": {
       "6": [
-        -3.5,
         -6.8,
         -3.8,
         -2.2,
@@ -4638,12 +4637,12 @@
         0.6,
         -1.1,
         1.2,
-        2.5
+        2.5,
+        2.3
       ]
     },
     "Biobío–Araucanía": {
       "6": [
-        -0.1,
         -1.1,
         -1.3,
         -0.1,
@@ -4656,12 +4655,12 @@
         -3.8,
         -0.8,
         1.2,
-        2.4
+        2.4,
+        -0.3
       ]
     },
     "Los Lagos–Aysén": {
       "6": [
-        0.4,
         -2.4,
         -1.5,
         -1.3,
@@ -4674,137 +4673,12 @@
         -1.1,
         0.4,
         0.0,
-        3.4
+        3.4,
+        1.7
       ]
     }
   },
   "clima_pendientes": [
-    {
-      "zona": "Arica–Parinacota",
-      "fecha": "2026-12-30",
-      "t_max_pred": 29,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 31.1,
-        "gfs_seamless": 24.7,
-        "icon_seamless": 28.8,
-        "gem_seamless": 31.8,
-        "meteofrance_seamless": 29.950000000000003
-      },
-      "med_tmax": 29.950000000000003
-    },
-    {
-      "zona": "Tarapacá (Iquique)",
-      "fecha": "2026-12-30",
-      "t_max_pred": 26,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 25.0,
-        "gfs_seamless": 24.9,
-        "icon_seamless": 28.0,
-        "gem_seamless": 25.4,
-        "meteofrance_seamless": 25.2
-      },
-      "med_tmax": 25.2
-    },
-    {
-      "zona": "Antofagasta",
-      "fecha": "2026-12-30",
-      "t_max_pred": 26,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 22.6,
-        "gfs_seamless": 23.4,
-        "icon_seamless": 28.3,
-        "gem_seamless": 29.0,
-        "meteofrance_seamless": 25.85
-      },
-      "med_tmax": 25.85
-    },
-    {
-      "zona": "Atacama (Copiapó)",
-      "fecha": "2026-12-30",
-      "t_max_pred": 31,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 31.8,
-        "gfs_seamless": 31.3,
-        "icon_seamless": 31.9,
-        "gem_seamless": 31.5,
-        "meteofrance_seamless": 31.65
-      },
-      "med_tmax": 31.65
-    },
-    {
-      "zona": "Coquimbo (La Serena)",
-      "fecha": "2026-12-30",
-      "t_max_pred": 25,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 26.7,
-        "gfs_seamless": 23.6,
-        "icon_seamless": 25.6,
-        "gem_seamless": 25.2,
-        "meteofrance_seamless": 25.4
-      },
-      "med_tmax": 25.4
-    },
-    {
-      "zona": "Valparaíso–Metropolitana",
-      "fecha": "2026-12-30",
-      "t_max_pred": 31,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 31.2,
-        "gfs_seamless": 34.4,
-        "icon_seamless": 32.5,
-        "gem_seamless": 31.9,
-        "meteofrance_seamless": 32.2
-      },
-      "med_tmax": 32.2
-    },
-    {
-      "zona": "Maule–Ñuble",
-      "fecha": "2026-12-30",
-      "t_max_pred": 32,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 29.5,
-        "gfs_seamless": 35.9,
-        "icon_seamless": 32.6,
-        "gem_seamless": 29.6,
-        "meteofrance_seamless": 31.1
-      },
-      "med_tmax": 31.1
-    },
-    {
-      "zona": "Biobío–Araucanía",
-      "fecha": "2026-12-30",
-      "t_max_pred": 24,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 22.8,
-        "gfs_seamless": 27.3,
-        "icon_seamless": 25.2,
-        "gem_seamless": 26.0,
-        "meteofrance_seamless": 25.6
-      },
-      "med_tmax": 25.6
-    },
-    {
-      "zona": "Los Lagos–Aysén",
-      "fecha": "2026-12-30",
-      "t_max_pred": 18,
-      "lead": 6,
-      "modelos_tmax": {
-        "ecmwf_ifs025": 16.7,
-        "gfs_seamless": 17.7,
-        "icon_seamless": 16.7,
-        "gem_seamless": 17.2,
-        "meteofrance_seamless": 16.95
-      },
-      "med_tmax": 16.95
-    },
     {
       "zona": "Arica–Parinacota",
       "fecha": "2026-12-31",
@@ -5812,10 +5686,136 @@
         "meteofrance_seamless": 18.0
       },
       "med_tmax": 18.0
+    },
+    {
+      "zona": "Arica–Parinacota",
+      "fecha": "2027-01-08",
+      "t_max_pred": 29,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 30.5,
+        "gfs_seamless": 25.2,
+        "icon_seamless": 28.9,
+        "gem_seamless": 31.5,
+        "meteofrance_seamless": 29.7
+      },
+      "med_tmax": 29.7
+    },
+    {
+      "zona": "Tarapacá (Iquique)",
+      "fecha": "2027-01-08",
+      "t_max_pred": 27,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 24.9,
+        "gfs_seamless": 25.2,
+        "icon_seamless": 28.6,
+        "gem_seamless": 24.9,
+        "meteofrance_seamless": 25.049999999999997
+      },
+      "med_tmax": 25.049999999999997
+    },
+    {
+      "zona": "Antofagasta",
+      "fecha": "2027-01-08",
+      "t_max_pred": 26,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 23.4,
+        "gfs_seamless": 22.9,
+        "icon_seamless": 27.3,
+        "gem_seamless": 28.6,
+        "meteofrance_seamless": 25.35
+      },
+      "med_tmax": 25.35
+    },
+    {
+      "zona": "Atacama (Copiapó)",
+      "fecha": "2027-01-08",
+      "t_max_pred": 31,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 31.8,
+        "gfs_seamless": 31.3,
+        "icon_seamless": 30.8,
+        "gem_seamless": 31.2,
+        "meteofrance_seamless": 31.25
+      },
+      "med_tmax": 31.25
+    },
+    {
+      "zona": "Coquimbo (La Serena)",
+      "fecha": "2027-01-08",
+      "t_max_pred": 25,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 28.2,
+        "gfs_seamless": 22.6,
+        "icon_seamless": 24.5,
+        "gem_seamless": 23.7,
+        "meteofrance_seamless": 24.1
+      },
+      "med_tmax": 24.1
+    },
+    {
+      "zona": "Valparaíso–Metropolitana",
+      "fecha": "2027-01-08",
+      "t_max_pred": 29,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 30.4,
+        "gfs_seamless": 28.8,
+        "icon_seamless": 28.0,
+        "gem_seamless": 28.2,
+        "meteofrance_seamless": 28.5
+      },
+      "med_tmax": 28.5
+    },
+    {
+      "zona": "Maule–Ñuble",
+      "fecha": "2027-01-08",
+      "t_max_pred": 31,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 29.8,
+        "gfs_seamless": 30.5,
+        "icon_seamless": 30.6,
+        "gem_seamless": 27.5,
+        "meteofrance_seamless": 30.15
+      },
+      "med_tmax": 30.15
+    },
+    {
+      "zona": "Biobío–Araucanía",
+      "fecha": "2027-01-08",
+      "t_max_pred": 23,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 24.0,
+        "gfs_seamless": 22.7,
+        "icon_seamless": 23.1,
+        "gem_seamless": 22.5,
+        "meteofrance_seamless": 22.9
+      },
+      "med_tmax": 22.9
+    },
+    {
+      "zona": "Los Lagos–Aysén",
+      "fecha": "2027-01-08",
+      "t_max_pred": 20,
+      "lead": 6,
+      "modelos_tmax": {
+        "ecmwf_ifs025": 18.9,
+        "gfs_seamless": 21.8,
+        "icon_seamless": 17.3,
+        "gem_seamless": 19.4,
+        "meteofrance_seamless": 19.15
+      },
+      "med_tmax": 19.15
     }
   ],
   "clima_acierto": {
-    "n": 1458,
+    "n": 1467,
     "acierto_2c": 64,
     "acierto_3c": 83,
     "error_medio": 1.81,
@@ -5827,7 +5827,7 @@
     "lon_punto": -67.52,
     "mag_esperada_aprox": 4.7,
     "mostrar_circulo": false,
-    "prob_M5_7d": 0.692,
+    "prob_M5_7d": 0.675,
     "radio_km": 420,
     "acierto_100km_pct": 19,
     "acierto_200km_pct": 36,
@@ -5866,7 +5866,7 @@
     "gatillo_lat": -23.98,
     "gatillo_lon": -66.74,
     "gatillo_lugar": "50 km WNW of San Antonio de los Cobres, Argentina",
-    "horas_desde": 54.8,
+    "horas_desde": 58.5,
     "prob_replica_M5_72h": 0.14,
     "mag_replica_esperada": 4.8,
     "radio_km": 150,
@@ -5874,12 +5874,12 @@
   },
   "alerta_tsunami": null,
   "parametros_aprendidos": {
-    "mu": 0.66605550435585,
-    "K": 0.0008839296071659027,
-    "alpha": 1.5734095030175708,
+    "mu": 0.666055320666614,
+    "K": 0.0008839265692060625,
+    "alpha": 1.5733709455855058,
     "c": 0.001,
-    "p": 1.2635584680639305,
-    "b": 1.4330866901209847,
+    "p": 1.2635643608041538,
+    "b": 1.433461206438801,
     "n_eventos_aprendizaje": 1263,
     "convergencia": true
   },
@@ -5888,15 +5888,15 @@
       "zona": "Antofagasta",
       "lat0": -26,
       "lat1": -23,
-      "prob_M5_7d": 0.692,
+      "prob_M5_7d": 0.675,
       "prob_M6_7d": 0.027,
-      "prob_M5_3d": 0.396,
+      "prob_M5_3d": 0.382,
       "prob_M6_3d": 0.011,
       "nivel": "MODERADO",
       "regimen": "REPLICAS",
       "mag_esperada": 5.2,
       "mag_maxima_historica": 7.4,
-      "n_ult7d": 25,
+      "n_ult7d": 20,
       "n_ult30d": 50,
       "factor_actividad": 3.0,
       "mag_max_ult30d": 6.0
@@ -5919,12 +5919,29 @@
       "mag_max_ult30d": 4.7
     },
     {
+      "zona": "Coquimbo (La Serena)",
+      "lat0": -32,
+      "lat1": -29,
+      "prob_M5_7d": 0.271,
+      "prob_M6_7d": 0.013,
+      "prob_M5_3d": 0.127,
+      "prob_M6_3d": 0.006,
+      "nivel": "NORMAL",
+      "regimen": "NORMAL",
+      "mag_esperada": 5.1,
+      "mag_maxima_historica": 6.4,
+      "n_ult7d": 10,
+      "n_ult30d": 19,
+      "factor_actividad": 2.43,
+      "mag_max_ult30d": 4.7
+    },
+    {
       "zona": "Atacama (Copiapó)",
       "lat0": -29,
       "lat1": -26,
-      "prob_M5_7d": 0.267,
+      "prob_M5_7d": 0.266,
       "prob_M6_7d": 0.019,
-      "prob_M5_3d": 0.125,
+      "prob_M5_3d": 0.124,
       "prob_M6_3d": 0.008,
       "nivel": "NORMAL",
       "regimen": "NORMAL",
@@ -5934,23 +5951,6 @@
       "n_ult30d": 12,
       "factor_actividad": 2.09,
       "mag_max_ult30d": 5.0
-    },
-    {
-      "zona": "Coquimbo (La Serena)",
-      "lat0": -32,
-      "lat1": -29,
-      "prob_M5_7d": 0.247,
-      "prob_M6_7d": 0.013,
-      "prob_M5_3d": 0.114,
-      "prob_M6_3d": 0.006,
-      "nivel": "NORMAL",
-      "regimen": "NORMAL",
-      "mag_esperada": 5.1,
-      "mag_maxima_historica": 6.4,
-      "n_ult7d": 8,
-      "n_ult30d": 17,
-      "factor_actividad": 2.18,
-      "mag_max_ult30d": 4.7
     },
     {
       "zona": "Arica–Parinacota",
@@ -5973,17 +5973,17 @@
       "zona": "Valparaíso–Metropolitana",
       "lat0": -35,
       "lat1": -32,
-      "prob_M5_7d": 0.194,
+      "prob_M5_7d": 0.207,
       "prob_M6_7d": 0.005,
-      "prob_M5_3d": 0.088,
+      "prob_M5_3d": 0.094,
       "prob_M6_3d": 0.002,
       "nivel": "NORMAL",
       "regimen": "NORMAL",
       "mag_esperada": 5.2,
       "mag_maxima_historica": 6.1,
-      "n_ult7d": 5,
-      "n_ult30d": 10,
-      "factor_actividad": 2.0,
+      "n_ult7d": 6,
+      "n_ult30d": 11,
+      "factor_actividad": 2.19,
       "mag_max_ult30d": 4.4
     },
     {
@@ -6001,7 +6001,7 @@
       "n_ult7d": 4,
       "n_ult30d": 12,
       "factor_actividad": 3.0,
-      "mag_max_ult30d": 4.6
+      "mag_max_ult30d": 4.5
     },
     {
       "zona": "Biobío–Araucanía",
@@ -6042,7 +6042,7 @@
     "activa": true,
     "nivel": "alerta",
     "zona": "Antofagasta",
-    "prob_M5_7d": 0.692,
+    "prob_M5_7d": 0.675,
     "prob_M6_7d": 0.027,
     "mag_esperada": 5.2,
     "umbral": 0.6,
@@ -6056,7 +6056,7 @@
     "mag": 6.0,
     "lugar": "JUJUY, ARGENTINA",
     "fecha": "30-12-2026",
-    "dias_desde": 2.3,
+    "dias_desde": 2.4,
     "replicas_vistas": 7,
     "replicas_hoy": 1,
     "replicas_manana": 1,
@@ -6860,15 +6860,6 @@
     ]
   },
   "historial_parametros": [
-    {
-      "fecha": "2026-10-31T19:29:25.853069+00:00",
-      "mu": 0.6596,
-      "K": 0.0002,
-      "alpha": 1.407,
-      "p": 2.5,
-      "b": 1.435,
-      "n_total": 6272
-    },
     {
       "fecha": "2026-10-31T22:47:00.670361+00:00",
       "mu": 0.6596,
@@ -8659,6 +8650,15 @@
       "p": 1.264,
       "b": 1.433,
       "n_total": 6291
+    },
+    {
+      "fecha": "2027-01-02T01:28:35.021635+00:00",
+      "mu": 0.6661,
+      "K": 0.0009,
+      "alpha": 1.573,
+      "p": 1.264,
+      "b": 1.433,
+      "n_total": 6292
     }
   ],
   "descargo": "Sistema auto-adaptativo con calibración. Probabilidades por zona para 7 días, NO predicción de día/hora/lugar. Oficial: SENAPRED, sismologia.cl."
